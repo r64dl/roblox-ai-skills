@@ -1,6 +1,6 @@
 # Roblox AI Skills
 
-A free vault of skills that teach AI assistants how to make Roblox games: scripting, building, UI, combat, saving data, monetization, publishing and everything between.
+A free vault of skills that teach AI assistants how to make Roblox games: scripting, building, UI, combat, saving data, monetization, marketing and everything between.
 
 A skill is a folder with a `SKILL.md` file. Your assistant reads the short description of each one, and opens the full instructions only when your task needs them. They work with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other tools that support [Agent Skills](https://agentskills.io).
 
@@ -63,6 +63,7 @@ Ask for what you want in plain words. The right skills load on their own.
 - "Add a daily reward with a seven-day streak."
 - "Build a low-poly floating island that looks professional."
 - "Make a portal effect that looks epic and still runs on phones."
+- "Plan my launch and write ten short video ideas for my game."
 
 New to Roblox? Ask your assistant to start with `roblox-start-here`.
 
@@ -71,7 +72,7 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 ## Skills
 
 <!-- catalogue:start -->
-**135 skills** in 17 categories.
+**147 skills** in 18 categories.
 
 <details>
 <summary><b>Foundations</b> (12): Luau, project structure, events, client and server basics, engine API lookup</summary>
@@ -285,15 +286,35 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 </details>
 
 <details>
-<summary><b>Publishing and growth</b> (8): Release, icons, discovery, analytics, events and policy</summary>
+<summary><b>Marketing</b> (14): Plans, store pages, short videos, ads, creators, launches, communities and measurement</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-ad-rules`](skills/roblox-ad-rules/SKILL.md) | Check promotions, sponsorships, giveaways and brand deals against Roblox advertising rules, including limits for players under 13. Use before accepting a sponsor, adding branded content or running a giveaway. |
+| [`roblox-ads-manager`](skills/roblox-ads-manager/SKILL.md) | Set up, test and judge Roblox ad campaigns with the right goal, budget, audience and thumbnails. Use before spending Robux or money on ads, or when ads bring players who leave. |
+| [`roblox-community-building`](skills/roblox-community-building/SKILL.md) | Grow and run a player community on Roblox and social apps with safe rules, moderation, feedback and events. Use for groups, Discord servers, codes, announcements or handling angry players. |
+| [`roblox-creator-partnerships`](skills/roblox-creator-partnerships/SKILL.md) | Find, contact and work with YouTubers, streamers and TikTok creators fairly, with clear briefs and honest disclosure. Use for influencer outreach, sponsorship messages or creator codes. |
+| [`roblox-discovery`](skills/roblox-discovery/SKILL.md) | Grow a game through recommendations, ads, search, social media and events, based on how Roblox ranks games. Use when a game has few players or before spending on ads. |
+| [`roblox-icons-thumbnails`](skills/roblox-icons-thumbnails/SKILL.md) | Design and test icons, thumbnails, names and trailers that honestly win clicks. Use when impressions are high but few people play, or before a launch. |
+| [`roblox-launch-campaign`](skills/roblox-launch-campaign/SKILL.md) | Run a game launch or major update with a countdown plan, soft launch, launch-day checklist and follow-up. Use when a release date is near or a past launch faded fast. |
+| [`roblox-marketing-measurement`](skills/roblox-marketing-measurement/SKILL.md) | Track where players come from with share links and launch data, and find which channel brings players who stay. Use for attribution, campaign tests or deciding where to spend time and money. |
+| [`roblox-marketing-plan`](skills/roblox-marketing-plan/SKILL.md) | Build a simple marketing plan with audience, promise, channels, budget and a weekly routine. Use when someone asks how to promote or grow a Roblox game, or has made a game that nobody plays. |
+| [`roblox-notifications`](skills/roblox-notifications/SKILL.md) | Bring players back with event reminders, update announcements and personal notifications, without spam. Use for returning players, RSVP prompts or notification text. |
+| [`roblox-shareable-moments`](skills/roblox-shareable-moments/SKILL.md) | Design moments, photo spots, invites and challenges that players want to share, so the game spreads by itself. Use to grow by word of mouth, add screenshots or improve invites. |
+| [`roblox-short-videos`](skills/roblox-short-videos/SKILL.md) | Plan, film and write short vertical videos for TikTok, YouTube Shorts and Reels that make people want to play. Use for video ideas, hooks, scripts, posting plans or when clips get no views. |
+| [`roblox-store-page`](skills/roblox-store-page/SKILL.md) | Write the title, description, genre and page media so that people find a game and press play. Use when renaming a game, writing a description, improving search or fixing a weak details page. |
+| [`roblox-trailers`](skills/roblox-trailers/SKILL.md) | Plan and record gameplay trailers and Roblox video thumbnails that pass review. Use for launch trailers, update videos or the video on a game page. |
+
+</details>
+
+<details>
+<summary><b>Publishing</b> (6): Release, updates, analytics, badges, translation and policy</summary>
 
 | Skill | What it does |
 | --- | --- |
 | [`roblox-analytics`](skills/roblox-analytics/SKILL.md) | Track funnels, economy and custom events with AnalyticsService, and read retention, session and revenue charts. Use when asking why players leave or what to improve. |
 | [`roblox-badges`](skills/roblox-badges/SKILL.md) | Create and award badges for achievements, milestones and events, safely and with good design. Use when adding badges or checking badge ownership. |
 | [`roblox-content-policy`](skills/roblox-content-policy/SKILL.md) | Check a game against Roblox's Community Standards, content ratings, IP and monetization rules before release. Use when unsure whether something is allowed, or after moderation. |
-| [`roblox-discovery`](skills/roblox-discovery/SKILL.md) | Grow a game through recommendations, ads, search, social media and events, based on how Roblox ranks games. Use when a game has few players or before spending on ads. |
-| [`roblox-icons-thumbnails`](skills/roblox-icons-thumbnails/SKILL.md) | Design and test icons, thumbnails, names and trailers that honestly win clicks. Use when impressions are high but few people play, or before a launch. |
 | [`roblox-live-ops`](skills/roblox-live-ops/SKILL.md) | Plan updates, events, seasons and content calendars, and run them safely on a live game. Use after launch or when players stop returning. |
 | [`roblox-localization`](skills/roblox-localization/SKILL.md) | Translate a game with automatic translation, localization tables, text keys and layouts that survive longer words. Use when adding languages or when text shows untranslated. |
 | [`roblox-publishing`](skills/roblox-publishing/SKILL.md) | Take a game from Studio to public with settings, access, requirements, updates and rollback. Use when releasing, updating, or when a game shows as private or unavailable. |

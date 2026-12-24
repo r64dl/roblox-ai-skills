@@ -3,7 +3,7 @@ name: roblox-icons-thumbnails
 description: Design and test icons, thumbnails, names and trailers that honestly win clicks. Use when impressions are high but few people play, or before a launch.
 license: MIT
 metadata:
-  category: publishing
+  category: marketing
 ---
 
 # Icons thumbnails
@@ -43,7 +43,7 @@ Change one thing at a time, and compare play-through rate over at least a week, 
 
 ## Related skills
 
-`roblox-discovery`, `roblox-ui-design`
+`roblox-discovery`, `roblox-ui-design`, `roblox-store-page`, `roblox-trailers`
 
 ## Official docs
 

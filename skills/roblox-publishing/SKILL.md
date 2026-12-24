@@ -45,7 +45,7 @@ First sentence: what you do. Then features, controls and how to contact you. No 
 
 ## Related skills
 
-`roblox-content-policy`, `roblox-icons-thumbnails`, `roblox-testing`, `roblox-live-ops`
+`roblox-content-policy`, `roblox-icons-thumbnails`, `roblox-testing`, `roblox-live-ops`, `roblox-launch-campaign`
 
 ## Official docs
 

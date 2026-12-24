@@ -69,7 +69,7 @@ Keep what raised retention, drop what did not, and write it down. Bring successf
 
 ## Related skills
 
-`roblox-configs-experiments`, `roblox-battle-pass`, `roblox-analytics`, `roblox-publishing`
+`roblox-configs-experiments`, `roblox-battle-pass`, `roblox-analytics`, `roblox-publishing`, `roblox-launch-campaign`, `roblox-notifications`
 
 ## Official docs
 

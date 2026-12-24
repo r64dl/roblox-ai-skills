@@ -63,7 +63,7 @@ end)
 
 ## Related skills
 
-`roblox-teleport-matchmaking`, `roblox-chat`, `roblox-discovery`
+`roblox-teleport-matchmaking`, `roblox-chat`, `roblox-discovery`, `roblox-shareable-moments`, `roblox-community-building`
 
 ## Official docs
 

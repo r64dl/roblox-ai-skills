@@ -58,7 +58,7 @@ Compare with the benchmarks for similar games on Creator Hub, not with generic n
 
 ## Related skills
 
-`roblox-configs-experiments`, `roblox-onboarding`, `roblox-game-design`
+`roblox-configs-experiments`, `roblox-onboarding`, `roblox-game-design`, `roblox-marketing-measurement`
 
 ## Official docs
 

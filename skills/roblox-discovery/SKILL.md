@@ -3,7 +3,7 @@ name: roblox-discovery
 description: Grow a game through recommendations, ads, search, social media and events, based on how Roblox ranks games. Use when a game has few players or before spending on ads.
 license: MIT
 metadata:
-  category: publishing
+  category: marketing
 ---
 
 # Discovery
@@ -44,7 +44,7 @@ Bots, bought visits, rewards for likes that break the rules, and copying another
 
 ## Related skills
 
-`roblox-analytics`, `roblox-onboarding`, `roblox-icons-thumbnails`, `roblox-live-ops`
+`roblox-analytics`, `roblox-onboarding`, `roblox-icons-thumbnails`, `roblox-live-ops`, `roblox-marketing-plan`, `roblox-store-page`, `roblox-ads-manager`
 
 ## Official docs
 

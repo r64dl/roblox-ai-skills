@@ -63,7 +63,7 @@ The reward itself arrives in `ProcessReceipt`. Do not grant it again when the ad
 
 ## Related skills
 
-`roblox-developer-products`, `roblox-analytics`
+`roblox-developer-products`, `roblox-analytics`, `roblox-ad-rules`
 
 ## Official docs
 
