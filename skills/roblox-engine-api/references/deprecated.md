@@ -1,0 +1,159 @@
+# Deprecated classes and members
+
+Generated from Roblox creator-docs (CC BY 4.0), Studio 0.751.0.7511598. Names, signatures and tags only.
+
+Do not use these in new code.
+
+- AccessoryDescription: Puffiness
+- AdGui: OnAdEvent
+- AdService: ShowVideoAd, VideoAdClosed
+- AnalyticsService: ApiKey, FireCustomEvent, FireEvent, FireInGameEconomyEvent, FireLogEvent, FirePlayerProgressionEvent
+- AnimationClipProvider: GetAnimationClip, GetAnimationClipById, GetAnimations
+- AnimationController: GetPlayingAnimationTracks, LoadAnimation, AnimationPlayed
+- AssetService: GetAssetIdsForPackage, GetCreatorAssetID, SearchAudio
+- Attachment: Rotation, WorldRotation, GetAxis, GetSecondaryAxis, SetAxis, SetSecondaryAxis
+- AudioEmitter: SimulationFidelity
+- AudioListener: SimulationFidelity
+- AudioPlayer: AssetId
+- AudioSearchParams: AudioSubtype
+- AvatarEditorService: CheckApplyDefaultClothing, ConformToAvatarRules, GetAvatarRules, GetBatchItemDetails, GetFavorite, GetInventory, GetItemDetails, GetOutfitDetails, GetOutfits, GetRecommendedAssets, GetRecommendedBundles, SearchCatalog
+- BadgeService: AwardBadge, CheckUserBadgesAsync, IsDisabled, IsLegal, UserHasBadge
+- BasePart: BackParamA, BackParamB, BackSurfaceInput, BottomParamA, BottomParamB, BottomSurfaceInput, brickColor, CollisionGroupId, Elasticity, Friction, FrontParamA, FrontParamB, FrontSurfaceInput, LeftParamA, LeftParamB, LeftSurfaceInput, RightParamA, RightParamB, RightSurfaceInput, RotVelocity, SpecificGravity, TopParamA, TopParamB, TopSurfaceInput, Velocity, BreakJoints, breakJoints, getMass, GetRenderCFrame, GetRootPart, MakeJoints, makeJoints, resize, LocalSimulationTouched, OutfitChanged, StoppedTouching
+- BaseScript: LinkedSource
+- BevelMesh (whole class)
+- BillboardGui: DistanceLowerLimit, DistanceUpperLimit
+- BodyAngularVelocity (whole class)
+- BodyForce (whole class)
+- BodyGyro (whole class)
+- BodyMover (whole class)
+- BodyPosition (whole class)
+- BodyThrust (whole class)
+- BodyVelocity (whole class)
+- BoolValue: changed
+- BrickColorValue: changed
+- Camera: CoordinateFrame, focus, GetLargestCutoffDistance, GetPanSpeed, GetTiltSpeed, Interpolate, PanUnits, SetCameraPanMode, TiltUnits
+- CaptureService: CaptureSaved
+- CFrameValue: changed
+- Chat: FilterStringForPlayerAsync
+- ClickDetector: mouseClick
+- CollectionService: GetCollection, ItemAdded, ItemRemoved
+- Color3Value: changed
+- Constraint: GetDebugAppliedForce, GetDebugAppliedTorque
+- ContentProvider: Preload
+- ContextActionService: BindActionToInputTypes
+- Controller: bindButton, getButton
+- CustomEvent (whole class)
+- CustomEventReceiver (whole class)
+- CylinderMesh (whole class)
+- CylindricalConstraint: SoftlockAngularServoUponReachingTarget
+- DataModel: GearGenreSetting, lighting, VIPServerId, VIPServerOwnerId, workspace, GetMessage, GetRemoteBuildMode, IsGearTypeAllowed, SavePlace, AllowedGearTypeChanged, ItemChanged, OnClose
+- DataStore: RemoveVersionAsync
+- Debris: MaxItems, addItem
+- Decal: Shiny, Specular
+- DoubleConstrainedValue (whole class)
+- EditableMesh: GetFacesWithAttribute, GetVerticesWithAttribute
+- Fire: size
+- Flag (whole class)
+- FlagStand (whole class)
+- FloorWire (whole class)
+- FormFactorPart: FormFactor, formFactor
+- FunctionalTest (whole class)
+- GamePassService: PlayerHasPass
+- GameSettings: VideoCaptureEnabled
+- GlobalDataStore: OnUpdate
+- Glue (whole class)
+- GuiBase2d: Localize
+- GuiBase3d: Color
+- GuiMain (whole class)
+- GuiObject: BackgroundColor, BorderColor, Draggable, Transparency, TweenPosition, TweenSize, TweenSizeAndPosition, DragBegin, DragStopped
+- GuiService: IsModalDialog, IsWindows, AddSelectionParent, AddSelectionTuple, RemoveSelectionGroup
+- Hat (whole class)
+- HingeConstraint: SoftlockServoUponReachingTarget
+- Hint (whole class)
+- Hole (whole class)
+- Hopper (whole class)
+- HopperBin (whole class)
+- Humanoid: CollisionType, LeftLeg, maxHealth, RightLeg, Torso, AddCustomStatus, AddStatus, ApplyDescription, ApplyDescriptionReset, GetPlayingAnimationTracks, GetStatuses, HasCustomStatus, HasStatus, LoadAnimation, loadAnimation, PlayEmote, RemoveCustomStatus, RemoveStatus, takeDamage, AnimationPlayed, CustomStatusAdded, CustomStatusRemoved, StatusAdded, StatusRemoved
+- InputAction: Fire
+- InsertService: AllowInsertFreeModels, ApproveAssetId, ApproveAssetVersionId, GetBaseCategories, GetBaseSets, GetCollection, GetFreeDecals, GetFreeModels, GetUserCategories, GetUserSets, Insert, loadAsset
+- Instance: archivable, children, clone, destroy, findFirstChild, getChildren, isDescendantOf, Remove, remove, childAdded
+- IntConstrainedValue (whole class)
+- IntValue: changed
+- JointInstance: part1
+- JointsService (whole class)
+- KeyframeSequenceProvider: GetAnimations, GetKeyframeSequence, GetKeyframeSequenceById
+- LayerCollector: GetLayoutNodeTree
+- Lighting: Outlines, ShadowColor, Technology, getMinutesAfterMidnight, setMinutesAfterMidnight
+- LocalizationService: GetTranslatorForPlayer
+- LocalizationTable: DevelopmentLanguage, Root, GetContents, GetString, RemoveKey, SetContents, SetEntry
+- ManualGlue (whole class)
+- ManualSurfaceJointInstance (whole class)
+- ManualWeld (whole class)
+- MarketplaceService: GetProductInfo, PlayerOwnsAsset, PlayerOwnsBundle, PromptPremiumPurchase
+- MeshPart: HasJointOffset, JointOffset
+- Message (whole class)
+- Model: BreakJoints, breakJoints, GetModelCFrame, GetModelSize, GetPrimaryPartCFrame, MakeJoints, makeJoints, move, moveTo, ResetOrientationToIdentity, SetIdentityOrientation, SetPrimaryPartCFrame
+- ModuleScript: LinkedSource
+- MotorFeature (whole class)
+- Mouse: hit, target, KeyDown, keyDown, KeyUp
+- NumberValue: changed
+- Object: className, isA
+- ObjectValue: changed
+- OpenCloudApiV1 (whole class)
+- OpenCloudService (whole class)
+- ParticleEmitter: VelocitySpread
+- Path: GetPointCoordinates
+- PathfindingService: EmptyCutoff, ComputeRawPathAsync, ComputeSmoothPathAsync
+- PhysicsService: CollisionGroupContainsPart, CreateCollisionGroup, GetCollisionGroupId, GetCollisionGroupName, GetCollisionGroups, RemoveCollisionGroup, SetPartCollisionGroup
+- Plane (whole class)
+- Player: CharacterAppearance, DataComplexity, DataReady, userId, GetFriendsOnline, GetRankInGroup, GetRankInGroupAsync, GetRoleInGroup, GetRoleInGroupAsync, IsBestFriendsWith, IsFriendsWith, isFriendsWith, IsInGroup, LoadBoolean, loadBoolean, LoadCharacter, LoadCharacterAppearance, LoadCharacterWithHumanoidDescription, LoadInstance, loadInstance, LoadNumber, loadNumber, LoadString, loadString, SaveBoolean, saveBoolean, SaveInstance, saveInstance, SaveNumber, saveNumber, SaveString, saveString, WaitForDataReady, waitForDataReady
+- PlayerGui: GetTopbarTransparency, SetTopbarTransparency, TopbarTransparencyChangedSignal
+- Players: localPlayer, NumPlayers, numPlayers, CreateHumanoidModelFromDescription, CreateHumanoidModelFromUserId, GetCharacterAppearanceAsync, GetHumanoidDescriptionFromOutfitId, GetHumanoidDescriptionFromUserId, getPlayers, playerFromCharacter, players
+- Plugin: CreateDockWidgetPluginGui, GetStudioUserId, ImportFbxAnimation, ImportFbxRig, OpenScript, PromptSaveSelection
+- PluginManager: CreatePlugin
+- PluginManagerInterface: CreatePlugin
+- PointsService (whole class)
+- Pose: MaskWeight
+- RayValue: changed
+- RocketPropulsion (whole class)
+- Rotate (whole class)
+- RotateP (whole class)
+- RotateV (whole class)
+- RunService: Reset
+- ScreenshotHud: ExperienceNameOverlayEnabled, OverlayFont, UsernameOverlayEnabled
+- SelectionBox: SurfaceColor
+- SelectionPartLasso (whole class)
+- SelectionPointLasso (whole class)
+- SelectionSphere: SurfaceColor
+- SensorBase: Sense
+- ServiceProvider: getService, service
+- SkateboardPlatform (whole class)
+- Skin (whole class)
+- SlidingBallConstraint: SoftlockServoUponReachingTarget
+- Snap (whole class)
+- SocialService: CanSendCallInviteAsync, PromptLinkSharing, PromptPhoneBook, CallInviteStateChanged, PhoneBookPromptClosed, OnCallInviteInvoked
+- Sound: EmitterSize, isPlaying, MaxDistance, MinDistance, Pitch, pause, play, stop
+- StarterGui: ResetPlayerGuiOnSpawn
+- Stats: HeartbeatTimeMs, PhysicsStepTimeMs
+- Status (whole class)
+- StringValue: changed
+- Studio: UI Theme
+- StudioService: DrawConstraintsOnTop, PromptImportFile, PromptImportFiles
+- Team: AutoColorCharacters, Score
+- Teams: RebalanceTeams
+- TeleportOptions: ReservedServerAccessCode, ShouldReserveServer
+- TeleportService: CustomizedTeleportUI, ReserveServer, ReserveServerAsync, TeleportPartyAsync, TeleportToPlaceInstance, TeleportToPrivateServer, TeleportToSpawnByName
+- Terrain: IsSmooth, AutowedgeCell, AutowedgeCells, ConvertToSmooth, GetCell, GetWaterCell, SetCell, SetCells, SetWaterCell
+- TerrainRegion: IsSmooth, ConvertToSmooth
+- TextBox: FontSize, TextColor, TextWrap
+- TextButton: FontSize, TextColor, TextWrap
+- TextFilterResult: GetChatForUserAsync
+- TextLabel: FontSize, TextColor, TextWrap
+- TorsionSpringConstraint: LimitEnabled
+- UIGridStyleLayout: ApplyLayout, SetCustomSortFunction
+- UserInputService: ModalEnabled, UserHeadCFrame, GetUserCFrame, UserCFrameChanged
+- Vector3Value: changed
+- Workspace: FilteringEnabled, InterpolationThrottling, BreakJoints, MakeJoints
+- WorldRoot: FindPartOnRay, findPartOnRay, FindPartOnRayWithIgnoreList, FindPartOnRayWithWhitelist, FindPartsInRegion3, findPartsInRegion3, FindPartsInRegion3WithIgnoreList, FindPartsInRegion3WithWhiteList, IsRegion3Empty, IsRegion3EmptyWithIgnoreList
+- WrapLayer: Puffiness, ShrinkFactor
+- WrapTarget: Stiffness

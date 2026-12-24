@@ -1,0 +1,427 @@
+# Schemas 1
+
+Generated from the Roblox Open Cloud OpenAPI file in creator-docs (CC BY 4.0). Base URL https://apis.roblox.com. `?` marks an optional parameter.
+
+- **AcceptGroupJoinRequestRequest**: object
+- **AdCreditConversionPreview**: { adCreditAmountMicros: string, effectiveO18Robux?: string, effectiveStandardRobux?: string, reason?: object, robuxAmount: string, tierBreakdown?: AdCreditConversionTierBreakdown[], valid: boolean }
+- **AdCreditConversionTierBreakdown**: { adCreditAmountMicros: string, adCreditPerRobux: number, robuxAmount: string, tier: string }
+- **AdFormat**: { format?: string, height?: integer, width?: integer }
+- **AdvertisableUniverse**: { universeId: string }
+- **AffiliateLink**: { campaignName: string, linkId: string, linkType: string, createdUtc: string, updatedUtc: string, universe?: object, referralCode: string, referralCodeType: object, launchData?: string, creatorType?: object, fallbackType?: object }
+- **AgentType**: enum User | Group
+- **AlertStorage.AlertCondition**: { operator: AlertStorage.ConditionOperator, threshold: number, evaluationMode: AlertStorage.EvaluationMode, periodOffsetMultiplier?: integer }
+- **AlertStorage.AlertConfigState**: enum Enabled | Disabled | PausedByRoblox | Syncing | Error
+- **AlertStorage.AlertInterval**: enum OneMinute | HalfHour | OneHour | OneDay
+- **AlertStorage.ConditionOperator**: enum Gt | Gte | Lt | Lte
+- **AlertStorage.EvaluationMode**: enum Absolute | PeriodOverPeriod
+- **AlertStorage.FiringStatus**: enum OK | Firing
+- **AlertStorage.ResourceType**: enum Universe
+- **AlertStorage.Severity**: enum SEV_0 | SEV_1 | SEV_2
+- **AlertStorage.WebhookReceiver**: { webhookConfigurationId: string }
+- **AlertStorage.WebhookReceiverConfig**: { receivers?: AlertStorage.WebhookReceiver[] }
+- **AnalyticsAlertControlPlane.Models.AlertConditionInput**: { operator?: AlertStorage.ConditionOperator, threshold?: number, evaluationMode?: AlertStorage.EvaluationMode, periodOffsetMultiplier?: integer }
+- **AnalyticsAlertControlPlane.Models.AlertConfigSummary**: { id: string, name: string, metric: string, severity: AlertStorage.Severity, description?: string, interval: AlertStorage.AlertInterval, filter?: AnalyticsAlertControlPlane.Models.AlertQueryFilter[], breakdown?: AnalyticsAlertControlPlane.Models.AlertQueryBreakdown[], condition: AlertStorage.AlertCondition }
+- **AnalyticsAlertControlPlane.Models.AlertDetailResponse**: { alertId: string, resourceType: AlertStorage.ResourceType, resourceId: string, name: string, metric: string, description?: string, severity: AlertStorage.Severity, interval: AlertStorage.AlertInterval, consecutiveOccurrences: integer, filter?: AnalyticsAlertControlPlane.Models.AlertQueryFilter[], breakdown?: AnalyticsAlertControlPlane.Models.AlertQueryBreakdown[], condition: AlertStorage.AlertCondition, configState: AlertStorage.AlertConfigState, webhookReceiverConfig?: AlertStorage.WebhookReceiverConfig, firingStatus: AlertStorage.FiringStatus, lastFiredAt?: string, createdAt: string, lastModifiedAt: string, lastModifiedBy?: string }
+- **AnalyticsAlertControlPlane.Models.AlertQueryBreakdown**: { dimensions: string[] }
+- **AnalyticsAlertControlPlane.Models.AlertQueryFilter**: { dimension: string, values: string[] }
+- **AnalyticsAlertControlPlane.Models.CreateAlertConfigRequest**: { name: string, metric: string, description?: string, severity: AlertStorage.Severity, interval: AlertStorage.AlertInterval, consecutiveOccurrences: integer, breakdown?: AnalyticsAlertControlPlane.Models.AlertQueryBreakdown[], filter?: AnalyticsAlertControlPlane.Models.AlertQueryFilter[], condition: AnalyticsAlertControlPlane.Models.AlertConditionInput, webhookReceiverConfig?: AlertStorage.WebhookReceiverConfig }
+- **AnalyticsAlertControlPlane.Models.FiringConditionResponse**: { firingValue: number, firingDimension?: AnalyticsAlertControlPlane.Models.FiringDimensionResponse }
+- **AnalyticsAlertControlPlane.Models.FiringDimensionResponse**: { dimension: string, value: string }
+- **AnalyticsAlertControlPlane.Models.FiringMetadataResponse**: { filter?: AnalyticsAlertControlPlane.Models.AlertQueryFilter[], breakdown?: AnalyticsAlertControlPlane.Models.AlertQueryBreakdown[], condition: AlertStorage.AlertCondition, firingCondition: AnalyticsAlertControlPlane.Models.FiringConditionResponse[] }
+- **AnalyticsAlertControlPlane.Models.IncidentDetailResponse**: { id: string, resourceType: AlertStorage.ResourceType, resourceId: string, status: AlertStorage.FiringStatus, openedAt: string, openedWindowStartAt: string, resolvedAt?: string, resolvedWindowStartAt?: string, firstFiringMetadata: AnalyticsAlertControlPlane.Models.FiringMetadataResponse, latestFiringMetadata: AnalyticsAlertControlPlane.Models.FiringMetadataResponse, alertConfig: AnalyticsAlertControlPlane.Models.AlertConfigSummary }
+- **AnalyticsAlertControlPlane.Models.UpdateAlertConfigRequest**: { name?: string, metric?: string, description?: string, severity?: AlertStorage.Severity, interval?: AlertStorage.AlertInterval, consecutiveOccurrences?: integer, breakdown?: AnalyticsAlertControlPlane.Models.AlertQueryBreakdown[], filter?: AnalyticsAlertControlPlane.Models.AlertQueryFilter[], condition?: AnalyticsAlertControlPlane.Models.AlertConditionInput, webhookReceiverConfig?: AlertStorage.WebhookReceiverConfig, configState?: AlertStorage.AlertConfigState }
+- **AnalyticsEvent**: { eventType?: object, eventDataJson?: string, timestamp?: string }
+- **AnalyticsQueryPublicApi.BreakdownValue**: { dimension: string, value: string, displayValue?: string }
+- **AnalyticsQueryPublicApi.DataPoint**: { time: string, value: number, stringValues?: string[], status?: DataStatus }
+- **AnalyticsQueryPublicApi.MetricValue**: { breakdowns?: AnalyticsQueryPublicApi.BreakdownValue[], dataPoints?: AnalyticsQueryPublicApi.DataPoint[] }
+- **Any**: { @type: string }
+- **ApplicationAuthorizationsApi.Models.Response.OperationConfigurationEntry**: { name: string, translationKey?: string }
+- **ApplicationAuthorizationsApi.Models.Response.ProductConfigurationEntry**: { name: string, translationKey?: string }
+- **ApplicationAuthorizationsApi.Models.Response.ScopeConfigurationEntry**: { scopeType: string, operation: string, targetType?: string, translationKey?: string, description?: string, riskLevel?: string, groupAllowed?: boolean, firstPartyOAuthOnly?: boolean, categories?: string[] }
+- **ApplicationAuthorizationsApi.Models.Response.ScopesConfigurationResponse**: { scopes: ApplicationAuthorizationsApi.Models.Response.ScopeConfigurationEntry[], scopeTypes: ApplicationAuthorizationsApi.Models.Response.ScopeTypeConfigurationEntry[], targetTypes: ApplicationAuthorizationsApi.Models.Response.TargetTypeConfigurationEntry[], targetParts: ApplicationAuthorizationsApi.Models.Response.TargetPartConfigurationEntry[], products: ApplicationAuthorizationsApi.Models.Response.ProductConfigurationEntry[], operations: ApplicationAuthorizationsApi.Models.Response.OperationConfigurationEntry[], oidcScopes: string[] }
+- **ApplicationAuthorizationsApi.Models.Response.ScopeTypeConfigurationEntry**: { name: string, translationKey?: string, product?: string }
+- **ApplicationAuthorizationsApi.Models.Response.TargetPartConfigurationEntry**: { name: string, type?: string, constraints?: string[], translationKey?: string }
+- **ApplicationAuthorizationsApi.Models.Response.TargetTypeConfigurationEntry**: { name: string, requiredParts?: string[], optionalParts?: string[], translationKey?: string }
+- **Asset**: { id?: integer, name?: string, description?: string, assetTypeId?: integer, socialLinks?: SocialLinkModel[], previewAssets?: object, createTime?: string, updateTime?: string, creatingUniverseId?: integer, categoryPath?: string, revisionId?: string }
+- **AssetAction**: enum Invalid | Edit | Use | Download | CopyFromRcc | UpdateFromRcc
+- **AssetGrantRequest**: { assetId?: integer, grantToDependencies?: boolean, parentVersionNumber?: integer }
+- **AssetPermissions.ErrorCode**: enum UnknownError | InvalidRequest | AssetNotFound | CannotManageAsset | PublicAssetCannotBeGrantedTo | CannotManageSubject | SubjectNotFound | AssetTypeNotEnabled | PermissionLimitReached | DependenciesLimitReached | NotRequestable | RequesterNotAConnection | AlreadyPending | AlreadyHasAccess | RequestNotFound | InvalidRequestStatus | RateLimited | CallerNotOwner | BatchSizeLimitExceeded
+- **AssetQuota**: { path?: string, quotaType?: object, assetType?: object, usage?: string, capacity?: string, period?: object, usageResetTime?: string }
+- **AssetSubType**: enum Invalid | Package
+- **AssetsUploadApi.Asset**: { path?: string, revisionId?: string, revisionCreateTime?: string, assetId?: string, displayName?: string, description?: string, assetType?: object, creationContext?: CreationContext, moderationResult?: object, published?: boolean, icon?: string, previews?: Preview[], state?: State, facebookSocialLink?: SocialLink, twitterSocialLink?: SocialLink, youtubeSocialLink?: SocialLink, twitchSocialLink?: SocialLink, discordSocialLink?: SocialLink, githubSocialLink?: SocialLink, robloxSocialLink?: SocialLink, guildedSocialLink?: SocialLink, devForumSocialLink?: SocialLink, tryAssetSocialLink?: SocialLink, isPublished?: boolean }
+- **AssetsUploadApi.Creator**: { userId?: string, groupId?: string, experienceId?: string }
+- **AssetsUploadApi.Status**: { code?: string, message?: string, details?: ErrorInfo[] }
+- **AssetType**: enum Invalid | Image | Tshirt | Audio | Mesh | Lua | Html | Text | Hat | Place | Model | Shirt | Pants | Decal | Avatar | Head | Face | Gear | Badge | GroupEmblem | Animation | Arms | Legs | Torso | RightArm | LeftArm | LeftLeg | RightLeg | Package | YoutubeVideo | GamePass | App | Code | Plugin | SolidModel | MeshPart | HairAccessory | FaceAccessory | NeckAccessory | ShoulderAccessory | FrontAccessory | BackAccessory | WaistAccessory | ClimbAnimation | DeathAnimation | FallAnimation | IdleAnimation | JumpAnimation | RunAnimation | SwimAnimation | WalkAnimation | PoseAnimation | LocalizationTableManifest | LocalizationTableTranslation | EmoteAnimation | Video | TexturePack | TshirtAccessory | ShirtAccessory | PantsAccessory | JacketAccessory | SweaterAccessory | ShortsAccessory | LeftShoeAccessory | RightShoeAccessory | DressSkirtAccessory | FontFamily | FontFace | MeshHiddenSurfaceRemoval | EyebrowAccessory | EyelashAccessory | MoodAnimation | DynamicHead | CodeSnippet | AdsVideo | OtaUpdate | Screenshot | RuntimePropertySet | StorePreviewVideo | GamePreviewVideo | CreatorExperienceConfig | FaceMakeup | LipMakeup | EyeMakeup
+- **AssetVersion**: { path?: string, createTime?: string, creationContext?: object, moderationResult?: object, published?: boolean }
+- **AssignRoleGroupMembershipRequest**: { role: string }
+- **AttributeAggregationFunction**: enum Invalid | Average | Median | Sum
+- **AudienceEstimateRequest**: { campaignContext: object }
+- **AudienceEstimateResponse**: { lowerBound: integer, upperBound: integer }
+- **AudienceReachNoticeKeyEnumNotice**: { key: object, metadata?: object }
+- **Audio**: { durationSeconds?: integer, audioType?: object, artist?: string, title?: string }
+- **AudioMetadata**: { title?: string, artist?: string, audioType?: AudioType, duration?: integer, tags?: string[], musicAlbum?: string, audioIsrc?: string, audioCategory?: string, audioSubcategory?: string, audioImageAssetId?: integer }
+- **AudioMetadataResult**: { assetId?: integer, resultStatus?: ResultStatus, audioMetadata?: AudioMetadata }
+- **AudioType**: enum AUDIO_TYPE_INVALID | AUDIO_TYPE_MUSIC | AUDIO_TYPE_SFX
+- **AvatarAsset**: { id?: integer, bundleId?: integer, meta?: object }
+- **BatchGetDeveloperProductConfigsResponse**: { developerProducts: DeveloperProductConfigV2[] }
+- **BatchGetGamePassConfigsResponse**: { gamePasses: GamePassConfigV2[] }
+- **BatchGetMemoryStoreHashMapItemsRequest**: { keys?: string[] }
+- **BatchGetMemoryStoreHashMapItemsResponse**: { items?: MemoryStoreHashMapItem[] }
+- **BatchGetProductTransactionVolumesResponse**: { productsTransactionVolumes: ProductTransactionVolume[] }
+- **BatchGetStatusRequest**: { campaignIds: string[] }
+- **BatchGetStatusResponse**: { failures?: CampaignIDFailure[], statuses?: CampaignStatus[] }
+- **BatchGetUniversePublishEligibilityResponse**: { universeEligibilities: object }
+- **BatchGrantPermissionsRequest**: { subjectType?: SubjectType, subjectId?: string, action?: AssetAction, requests?: AssetGrantRequest[], assetIds?: integer[], enableDeepAccessCheck?: boolean }
+- **BatchGrantPermissionsResponse**: { successAssetIds?: integer[], errors?: GrantPermissionError[] }
+- **BenchmarkType**: enum BENCHMARK_TYPE_INVALID | BENCHMARK_TYPE_GENRE | BENCHMARK_TYPE_SIMILARITY | BENCHMARK_TYPE_TOP_EXPERIENCES
+- **BenchmarkTypeData**: { benchmarkType?: string, currentPercentile?: integer, percentileMap?: object, genre?: string, benchmarkTime?: string }
+- **BetaFeatureDto**: { FeatureName: string, Date: string, Enabled: boolean, Carryover?: boolean, Optout?: integer }
+- **BetaFeatureMetadataDto**: { BetaFeaturesEnrolled: boolean }
+- **BillDetailsResponse**: { accountState?: object, billId?: string, billStatus: object, usageAmount: object, taxAmount: object, totalAmount: object, usages: ConsumerUsage[], billingAddress: object, robloxAddress: object, taxId?: string, taxIdType?: object, payments: Payment[], conversionRate?: number }
+- **BillingAccount**: { adCreditBalanceMicros?: string, createTime?: string, creator?: object, displayName?: string, failedPaymentBalanceMicros?: string, id?: string, limits?: object, organizationId?: string, outstandingBalanceMicros?: string, paymentMethods?: PaymentMethod[], paymentSetupUrl?: string, paymentStatus?: string, paymentStatusReason?: string, status?: string, supportedPaymentTypes?: string[], timeZone?: string, type?: string, updateTime?: string }
+- **BillingAccountOption**: { creator: object, displayName: string, id: string, maximumDailyBudgetMicros?: string, paymentSetupUrl?: string, paymentStatus?: string, paymentStatusReason?: string, paymentTypes: string[], status: string, type: string }
+- **BillingActivitiesResponse**: { accountState?: object, billSummaries?: BillSummary[], currentBalance: object, monthToDateBalance: object, chargingThreshold: object }
+- **BillSummary**: { timestamp: integer, billId?: string, billStatus: object, totalAmount: object }
+- **Budget**: { amountMicros: string, scheduledAmountMicros?: string, scheduledEffectiveTime?: string, type: string }
+- **BudgetConstraint**: { budgetType: string, maximumAmountMicros?: string, maximumDurationInDays?: integer, minimumAmountMicros: string }
+- **BulkDeleteSavesRequest**: { targets: DeleteSaveRequest[] }
+- **BulkDeleteSavesResponse**: { deletedCount?: integer }
+- **CalculateExperimentMdeResponse**: { operation?: object }
+- **Campaign**: { autoReloadAdCreditEnabled?: boolean, billingAccountId?: string, budget?: Budget, createTime?: string, creativeAssetIds?: string[], creator?: object, deliveryStatus?: string, deliveryStatusReasons?: string[], id?: string, name?: string, objective?: string, paymentType?: string, schedule?: Schedule, status?: string, targetUniverseId?: string, targeting?: Targeting, updateTime?: string, video?: object }
+- **CampaignAd**: { creativeAssetId: string, deliveryStatus: string, id: string, removeTime?: string, reviewIssues?: Reason[], reviewStatus: string, status: string }
+- **CampaignIDFailure**: { id?: string, reason?: string }
+- **CampaignOptionsResponse**: { adFormats?: AdFormat[], billingAccounts?: BillingAccountOption[], budgetConstraints?: BudgetConstraint[], creativeRequirements?: object, eligibility?: object, mutableFields?: string[], objectiveOptions?: ObjectiveOption[], objectives?: string[], paymentTypes?: string[], targetingDimensions?: TargetingDimensions, video?: object }
+- **CampaignRecommendationRequest**: { campaignContext: object }
+- **CampaignRecommendationResponse**: { budgetOptionsMicros: string[], budgetType: string, durationOptionsInDays: integer[], recommendedBudgetMicros: string }
+- **CampaignStatus**: { deliveryStatus?: string, deliveryStatusReasons?: string[], id?: string, status?: string }
+- **CanPublishResponse**: { result?: object }
+- **CanUseApiKeysResponse**: { canUseApiKeys?: boolean }
+- **Category**: { type?: string, label?: string, allows_multiple_selections?: boolean, options: Option[] }
+- **CategoryGroupOutput**: { name?: string, categories?: CategoryOutput[] }
+- **CategoryOutput**: { id?: string, name?: string, state?: string, presets?: PresetOutput[], violation?: string, hasViolation?: boolean }
+- **CategoryResponse**: { category?: object, rank?: integer }
+- **ChangelogLink**: { url?: string, label?: string }
+- **ChangelogPost**: { id?: string, title?: string, userDate?: string, createdAt?: string, updatedAt?: string, keyTakeaways?: string, primaryLinkUrl?: string, primaryLinkLabel?: string, secondaryLinks?: ChangelogLink[], likeCount?: integer, postCount?: integer, author?: string, views?: integer, attachmentUrl?: string, attachmentYoutubeUrl?: string, source?: object, postPostId?: string, tags?: string[] }
+- **ChangelogPostsResponse**: { posts?: ChangelogPost[], page?: integer, pageSize?: integer, totalCount?: integer }
+- **ChannelPreferenceResponse**: { userId: integer, placeId: integer, channelId: string, channelContentPreference: object }
+- **CheckEligibilityResponse**: { eligibilityRequirementResults?: EligibilityRequirementResult[] }
+- **ClientLog**: { messageTimestampMs: string, universeId: integer, placeId: string, placeVersion: string, sessionId: string, severity: object, message: string, stackTrace: string, messageTemplate?: string, context?: string, loggerFullPath?: string, skippedCount: integer, rateLimitedCount: integer, structuredStackTrace?: StructuredStackFrame[] }
+- **ClientStatusGetRequest**: { browserTrackerId?: integer }
+- **ClientStatusSetRequest**: { status?: string, browserTrackerId?: integer }
+- **CommerceApi_Models_CommerceGrantableModel**: { id?: string, grantableType?: object, grantableAssetId?: string, developerProductId?: integer, name?: string, description?: string, imageAssetId?: integer }
+- **CommerceApi_Models_CommerceProductModel**: { id?: string, commerceItem?: object, commerceGrantables?: CommerceApi_Models_CommerceGrantableModel[], bundlingFee?: object, reviewTasks?: CommerceApi_Models_Responses_CommerceProductReviewTaskModel[] }
+- **CommerceApi_Models_Responses_CommerceProductReviewTaskModel**: { reviewType?: object, reviewReferenceId?: string }
+- **CommerceApi_Models_Responses_CreateCommerceProductResponse**: { commerceProduct?: object }
+- **CommerceApi_Models_Responses_GetVirtualBenefitResponse**: { status?: object, commerceDigitalBenefit?: object }
+- **CommerceApi_Models_Responses_ListCommerceProductsResponse**: { commerceProducts?: CommerceApi_Models_CommerceProductModel[], previousCursor?: string, nextCursor?: string, hasMore?: boolean }
+- **CommerceApi_Models_Responses_UpdateCommerceProductResponse**: object
+- **CommerceApi_Models_Responses_UploadVirtualBenefitImageResponse**: { imageAssetId?: integer }
+- **CompleteExperimentResponse**: { operation?: object }
+- **ConfigRepositoryDraft**: { draftHash?: string, entries?: object, conditionalRules?: object }
+- **ConfigRepositoryFull**: { entries?: object, metadata?: object, conditionalRules?: object }
+- **ConfigRepositoryValues**: { metadata?: object, entries?: object, conditionalRules?: object }
+- **ConfigureExperienceNotificationResponse**: { id?: string, name?: string, content?: string }
+- **ConfigureExperienceNotificationsListResponse**: { notificationStringConfigs?: ConfigureExperienceNotificationResponse[], previousPageCursor?: string, nextPageCursor?: string }
+- **ConsumerConfigurationResponse**: { accountState?: object, accountInfoComplete?: boolean, serviceConfigurations: ServiceConfiguration[] }
+- **ConsumerUsage**: { consumerId: integer, consumerName?: string, subtotalAmount: object, serviceUsages: ServiceUsage[] }
+- **ContentMessage**: { createTime?: string, updateTime?: string, plainText?: string, author?: string, messageReaction?: MessageReaction[] }
+- **CreateAffiliateLinkResponse**: { affiliateLink: object }
+- **CreateBetaFeatureRequest**: { FeatureName: string, Date: string, Enabled: boolean, Carryover?: boolean, Optout?: integer }
+- **CreateCampaignRequest**: { autoReloadAdCreditEnabled?: boolean, billingAccountId?: string, budget: Budget, creativeAssetIds: string[], idempotencyKey?: string, name: string, objective: string, paymentType: string, schedule: Schedule, targetUniverseId: string, targeting?: object, video?: object }
+- **CreateCreativeRequest**: { assetId: string, universeId?: string }
+- **CreateCustomMatchmakingSignalRequest**: { scoringConfigurationId?: string, signalConfiguration?: CustomSignalConfiguration }
+- **CreateCustomMatchmakingSignalResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **CreateDashboardResponse**: { dashboard?: object }
+- **CreateDeepCopyResponse**: { operationType?: object, operationId?: string, operationError?: object }
+- **CreateEntryRequest**: { value: integer }
+- **CreateExperimentResponse**: { operation?: object }
+- **CreateLookResponse**: { id?: string, errorCode?: integer, errorDescription?: string, warnings?: LookApi.ErrorResponse[] }
+- **CreateMatchmakingPlayerAttributeDefinitionRequest**: { universeId?: integer, name?: string, dataType?: MatchmakingAttributeDataType, defaultValue?: MatchmakingAttributeValue, attributeValueLocation?: MatchmakingAttributeValueLocation }
+- **CreateMatchmakingPlayerAttributeDefinitionResponse**: { playerAttributeDefinition: MatchmakingPlayerAttributeDefinition }
+- **CreateMatchmakingScoringConfigurationRequest**: { universeId?: integer, name?: string, matchmakingSignalWeights?: { Invalid?: number, Occupancy?: number, Age?: number, Language?: number, Latency?: number, PreferredPlayers?: number, VoiceChat?: number, DeviceType?: number, PlayHistory?: number, TextChat?: number }, customSignalWeights?: object, template?: MatchmakingScoringConfigurationTemplate }
+- **CreateMatchmakingScoringConfigurationResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **CreateMatchmakingServerAttributeDefinitionRequest**: { universeId?: integer, name?: string, dataType?: MatchmakingAttributeDataType, defaultValue?: MatchmakingServerAttributeDefaultValue }
+- **CreateMatchmakingServerAttributeDefinitionResponse**: { playerAttributeDefinition: MatchmakingServerAttributeDefinition }
+- **CreateMemoryStoreQueueItemRequest**: { data?: object, ttl?: string, priority?: number }
+- **CreateNotificationStringResponse**: { id?: string }
+- **CreatePaymentProfileResponse**: { clientSecret?: string }
+- **CreatePlaceOperationResponse**: { placeId?: integer }
+- **CreatePlaceVersionOperationResponse**: { versionNumber?: integer }
+- **CreatePluginMetadataRequest**: { pluginAssetId: integer, assetVersionId: integer, latestVersion: integer, enabled: boolean, moderated: boolean, pluginName: string, autoUpdateEnabled: boolean }
+- **CreateSaveRequest**: { targetType: object, targetId: integer, collectionName?: string }
+- **CreateUniverseOperationResponse**: { universeId?: integer, rootPlaceId?: integer }
+- **CreateUniverseTransactionResponse**: { depositRobuxAmount: integer }
+- **CreationContext**: { creator?: AssetsUploadApi.Creator, expectedPrice?: integer, creatingUniverseId?: integer, assetPrivacy?: object }
+- **Creative**: { assetId?: string, assetName?: string, assetType?: string, billingAccountId?: string, createTime?: string, height?: integer, id?: string, isArchived?: boolean, moderationStatus?: string, source?: string, universeId?: string, updateTime?: string, width?: integer }
+- **Creator**: { creatorType: object, creatorId: integer }
+- **CreatorEligibilityEnum**: enum AgeEstimationVerified | IdVerified | HasRobloxPremium | Has2SVEnabled | ModerationStatusOk | HasActiveSubscription | PhoneVerified
+- **CreatorEligibilityWarningEnum**: enum parentLinkExpiration | plusExpiration | plusGrantEndingSoon | plusGrantGracePeriod | plusGrantExpired
+- **CreatorInvoiceReadinessRequirement**: enum invalid | accountInfo | invoicingContact
+- **CreatorNoticeKeyEnumNotice**: { key: object, metadata?: object }
+- **CreatorNotification**: { notificationType?: string, status?: object, localizedNotificationTypeName?: string, localizedNotificationTypeDescription?: string, notificationChannelPreferences?: NotificationChannelPreferences[] }
+- **CreatorNotificationCategory**: { notificationCategoryName?: string, localizedNotificationCategoryName?: string, notifications?: CreatorNotification[] }
+- **CreatorPublishPermissionRequirement**: { id: object, isCompleted: boolean, isEnabled: boolean, tierRequirements: CreatorPublishPermissionTierRequirement[] }
+- **CreatorPublishPermissionsResponse**: { currentTier: object, tierOrder: CreatorTierEnum[], requirements: CreatorPublishPermissionRequirement[], ageBracket: object, countryCode: string, hasExemptSubscription?: boolean, notices: CreatorNoticeKeyEnumNotice[] }
+- **CreatorPublishPermissionTierRequirement**: { tier: object, isRequired: boolean }
+- **CreatorStoreAsset**: { voting?: object, creator?: object, creatorStoreProduct?: object, asset: object }
+- **CreatorStreamNotification**: { notificationId: string, notificationType: string, senderUserId?: integer, createdUtcTimeInMs?: integer, updatedUtcTimeInMs?: integer, creatorStreamNotificationContent?: object, read?: boolean, readUtcTimeInMs?: integer, referenceId: string }
+- **CreatorTierEnum**: enum Blocked | Private | Trusted | Everyone
+- **CreatorType**: enum Invalid | User | Group
+- **CustomDashboardValidationIssue**: { fieldPath?: string, reason?: object, message?: string, rejectedValues?: string[] }
+- **CustomSignalConfiguration**: { name?: string, weight?: number, customSignalType?: CustomSignalType, playerCategoricalSignalConfiguration?: PlayerCategoricalSignalConfiguration, serverCategoricalSignalConfiguration?: ServerCategoricalSignalConfiguration, serverNumericalSignalConfiguration?: ServerNumericalSignalConfiguration, playerNumericalSignalConfiguration?: PlayerNumericalSignalConfiguration, description?: string }
+- **CustomSignalType**: enum Invalid | PlayerCategorical | ServerCategorical | ServerNumerical | PlayerNumerical
+- **DashboardMetadata**: { dashboardId?: string, universeId?: string, name?: string, description?: string, lifecycleState?: object, isPinned?: boolean, pinnedTime?: object, createdTime?: object, createdBy?: object, updatedTime?: object, updatedBy?: object, publishedTime?: object, publishedBy?: object, deletedTime?: object, deletedBy?: object, headEtag?: string, latestPublishedDocumentId?: string, latestPublishedVersion?: string }
+- **Datapoint**: { timestamp: string, value: number }
+- **DataStatus**: enum Valid | Projected | NotStatisticallySignificant | InsufficientSampleSize
+- **DataStore**: { name?: string, createdTime?: string }
+- **DataStoreEntry**: { path?: string, createTime?: string, revisionId?: string, revisionCreateTime?: string, state?: string, etag?: string, value?: object, id?: string, users?: string[], attributes?: object }
+- **DataStoreLocation**: { dataStoreName?: string, scope?: string, keyTemplate?: string, valuePath?: string }
+- **DataStores.DataStore**: { path?: string, createTime?: string, expireTime?: string, state?: string, id?: string }
+- **Decal**: { textureId?: integer, textureRevisionId?: string }
+- **DeclineGroupJoinRequestRequest**: object
+- **DeleteCustomMatchmakingSignalResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **DeleteDashboardResponse**: { metadata?: object }
+- **DeleteGameServerResponse**: object
+- **DeleteMatchmakingPlayerAttributeDefinitionResponse**: object
+- **DeleteMatchmakingScoringConfigurationResponse**: object
+- **DeleteMatchmakingServerAttributeDefinitionResponse**: object
+- **DeletePaymentProfileResponse**: object
+- **DeleteSaveRequest**: { targetType: object, targetId: integer, collectionName?: string }
+- **DeveloperProductConfigV2**: { productId: integer, name: string, description: string, iconImageAssetId: integer, universeId: integer, isForSale: boolean, priceInformation: object, isImmutable: boolean, createdTimestamp: string, updatedTimestamp: string, isManagedPricingEnabled: boolean }
+- **DeveloperSubscriptionProductApiResponseModel**: { id?: string, universeId?: integer, name?: string, description?: string, imageAssetId?: integer, periodType?: object, productType?: object, productStatusType?: object, basePriceId?: string, initialActivationTimestampMs?: integer, createdTimestampMs?: integer, updatedTimestampMs?: integer, currencyType?: object, priceInRobux?: integer, isRegionalPricingEnabled?: boolean }
+- **DeveloperSubscriptionsApi.BreakdownValue**: { dimension: string, value: string }
+- **DeveloperSubscriptionsApi.MetricValue**: { breakdowns: DeveloperSubscriptionsApi.BreakdownValue[], datapoints: Datapoint[] }
+- **DeveloperSubscriptionsApi.QueryResponse**: { values?: DeveloperSubscriptionsApi.MetricValue[] }
+- **DimensionValue**: { value: string, displayValue?: string }
+- **DimensionValues**: { dimension: string, values?: DimensionValue[] }
+- **DimensionValuesOperationResult**: { path?: string, done?: boolean, response?: DimensionValuesResponse, metadata?: OperationMetadata }
+- **DimensionValuesRequest**: { metric: string, dimensions?: string[], startTime: string, endTime: string, filter?: QueryFilter[], granularity?: MetricGranularity, limit?: integer }
+- **DimensionValuesResponse**: { values?: DimensionValues[] }
+- **DiscardExperimentResponse**: { operation?: object }
+- **DiscardMemoryStoreQueueItemsRequest**: { readId?: string }
+- **Dmaas.ListGameServersResponse**: { gameServers?: GameServerResponse[], nextPageToken?: string }
+- **Dmaas.Operation**: { path?: string, metadata?: object, done?: boolean, error?: object, response?: object }
+- **DraftHashResponse**: { draftHash?: string }
+- **EligibilityCheck**: { checkType?: string, isDiscoverable?: boolean }
+- **EligibilityRequirementResult**: { eligibilityRequirement?: object, eligible?: boolean }
+- **Entry**: { path?: string, id?: string, value?: integer }
+- **EntryPoint**: { name: string, isEnabled: boolean }
+- **EntryVersion**: { version?: string, deleted?: boolean, contentLength?: number, createdTime?: string, objectCreatedTime?: string }
+- **Error**: { code?: integer, message?: string }
+- **ErrorInfo**: { reason?: string, domain?: string, metadata?: object }
+- **ErrorLogDetail**: { id: string, logSeverity?: string, logSource?: string, os?: string, platform?: string, message: string, stacktrace?: string, firstSeenUtc?: string, firstSeenPlaceVersion?: integer }
+- **ErrorLogDetailResponse**: { values?: ErrorLogDetail[] }
+- **ExperienceReview**: { id: string, asset_id: integer, asset_version: integer, comment: string, category_type: string, category_option_ids: string[], metadata: object, created_utc: integer }
+- **ExperienceReviewListResponse**: { reviews: ExperienceReview[], next_cursor: string, has_more: boolean }
+- **ExperimentProductDetail**: { productType: object, productIdentifier: string, productName: string, iconAssetId: integer, originalPriceInRobux: integer, newPriceInRobux: integer, priceChangePercent: number }
+- **ExperimentState**: enum EXPERIMENT_STATE_DRAFT | EXPERIMENT_STATE_SCHEDULED | EXPERIMENT_STATE_RUNNING | EXPERIMENT_STATE_COMPLETED | EXPERIMENT_STATE_CANCELLED | EXPERIMENT_STATE_DELETED
+- **ExperimentSummary**: { id?: string, name?: string, description?: string, createdTime?: string, lastUpdatedTime?: string, startedTime?: string, stoppedTime?: string, state?: object, createdBy?: string, experimentConfigKey?: string, scheduledTime?: string, durationSeconds?: integer, productType?: object }
+- **ExternalEligibility**: enum Invalid | Eligible | Ineligible
+- **FiatPaidAccessService.Roblox.Global.Entities.V1.EntityIdWildcard**: enum Invalid | Any
+- **FiatPaidAccessService.Roblox.Global.Entities.V1.EntityType**: enum Invalid | CompositeAccess | User | Group | Asset | Universe | Place | Roleset | AssetType | AssetHash | Team | Organization | TaxInfo | AdAccount | Bundle | Any | ArrakisRelationship | UserKey | AssetAccessCategory | GroupChannel | CommunicationsPlatformMessage | UserExperienceData
+- **FiatPaidAccessService.Roblox.Global.Ids.V1.EntityId**: { type?: FiatPaidAccessService.Roblox.Global.Entities.V1.EntityType, stringValue?: string, longValue?: integer, wildcardValue?: FiatPaidAccessService.Roblox.Global.Entities.V1.EntityIdWildcard, enumOrdinal?: integer, uuidValue?: string, valueOneofCase?: FiatPaidAccessService.Roblox.Global.Ids.V1.EntityId.ValueOneofOneofCase }
+- **FiatPaidAccessService.Roblox.Global.Ids.V1.EntityId.ValueOneofOneofCase**: enum None | StringValue | LongValue | WildcardValue | EnumOrdinal | UuidValue
+- **File**: { contentType?: string, filesize?: integer, md5Checksum?: string, chunkPlan?: integer[] }
+- **FilterFieldInfo**: { field?: object, type?: object, values?: ?[] }
+- **FilterOperation**: enum In | NotIn | GreaterThan | GreaterThanOrEqual | LessThan | LessThanOrEqual | Match
+- **FilterOptionsResponse**: { filters?: { EngineVersion?: FilterFieldInfo, PlaceVersion?: FilterFieldInfo, ALL?: FilterFieldInfo, ServerRegion?: FilterFieldInfo } }
+- **FindPersonalizedConfigsResponse**: { personalizedConfigs: ThumbnailPersonalizedConfig[], nextCursor?: string }
+- **FindThumbnailsResponse**: { homepageThumbnails: HomepageThumbnail[], nextCursor?: string }
+- **FindUniverseRegexesHttpResponse**: { universeRegexes?: UniverseRegexHttpResponse[] }
+- **ForecastRestartResponse**: { placeForecasts?: object }
+- **FreeTierUsageItem**: { serviceId?: string, resourceId?: string, monthlyFreeUnits?: integer, consumed?: number, remaining?: number, lastUpdatedUtc?: string }
+- **FreeTierUsagesResponse**: { monthStartUtc?: string, usages?: FreeTierUsageItem[] }
+- **FunnelProgress**: { funnelName?: string, step?: integer, stepName?: string }
+- **GameEventResponse**: { id?: string, title?: string, displayTitle?: string, subtitle?: string, displaySubtitle?: string, description?: string, displayDescription?: string, startTime?: string, endTime?: string, universeId?: integer, placeId?: integer, host?: object, visibility?: object, featuringStatus?: object, tagline?: string, categories?: CategoryResponse[], thumbnails?: ThumbnailResponse[], allThumbnailsCreated?: boolean, categoriesUpdated?: boolean, userRsvpStatus?: object, createTime?: string, updateTime?: string, scheduledConfigs?: ScheduledConfigResponse[] }
+- **GamePassConfigV2**: { gamePassId: integer, name: string, description: string, isForSale: boolean, iconAssetId: integer, createdTimestamp: string, updatedTimestamp: string, priceInformation: object, isManagedPricingEnabled: boolean, isTrialEnabled: boolean }
+- **GamePassMetadataResponse**: { gamePassMaxNameLength: integer, gamePassMaxDescriptionLength: integer, gamePassMinPrice: integer, gamePassMaxPrice: integer, GamePassPixelImageSize: integer, gamePassDefaultIconAssetId: integer }
+- **GameServer**: { placeId: string, placeVersion: string, jobId: string, engineVersion: string, createTime: string, uptime: string, memoryUsageBytes: integer, frameRate: number, occupancy: integer, maxOccupancy: integer, type: object, full: boolean, shutDown: boolean, status: object, terminationTime: string, playerIds: integer[], serverRegion?: string }
+- **GameServerLog**: { messageTimestampMs: string, universeId: integer, placeId: string, placeVersion: string, jobId: string, severity: object, message: string, stackTrace: string, messageTemplate?: string, context?: string, loggerFullPath?: string, skippedCount: integer, rateLimitedCount: integer, structuredStackTrace?: StructuredStackFrame[] }
+- **GameServerResponse**: { path: string, serverType: string, status: string, createTime?: string, placeVersion?: integer }
+- **GameServerTaskLogsResponse**: { gameServerLogs?: TaskLogEntry[], nextPageToken?: string }
+- **GameServerTaskResponse**: { path: string, state: string, createTime: string, updateTime: string, timeoutSeconds?: integer, script?: string, output?: object, error?: object }
+- **GameUpdateMessageModel**: { universeId?: integer, createdOn?: string, createdOnKey?: string, creatorType?: string, creatorId?: integer, creatorName?: string, expiredOn?: string, content?: string, impressions?: integer, plays?: integer, unfollows?: integer }
+- **GameUpdateTextFilterResponse**: { filteredGameUpdateText?: string, isFiltered?: boolean, moderationLevel?: object }
+- **GeneratedMaterial**: { colorMapUrl?: string, normalMapUrl?: string, metalnessMapUrl?: string, roughnessMapUrl?: string }
+- **GenerateMaterialOperationResponse**: { operationId?: string, error?: object, filteredText?: string }
+- **GenerateMetricsSummaryResponse**: { id?: string, done?: boolean, report?: object, insight?: object }
+- **GenerateMockServerSignalValuesResponse**: { exampleGameSignalValues?: MockServerSignalValues[] }
+- **GenerateSpeechAssetRequest**: { text: string, speechStyle?: object }
+- **GetAccountResponse**: { account: object }
+- **GetAllCreatorNotificationSettingsResponse**: { categories?: CreatorNotificationCategory[] }
+- **GetAllowlistSelfEnrollmentEligibilityResponse**: { isEligible: boolean }
+- **GetAssetDependenciesPageResponse**: { results: GetAssetDependenciesResult[], sourceAssetVersionNumber: integer, hasMore?: boolean, nextPageToken?: string }
+- **GetAssetDependenciesResult**: { assetId: object, accessStatus: object, accessReason?: object }
+- **GetAssetPackageMetadataRequest**: { assetId?: integer, assetVersionNumber?: integer }
+- **GetAudioMetadataResponse**: { audioMetadataResults?: AudioMetadataResult[] }
+- **GetBenchmarkScorecardResponse**: { metricTime?: string, currentValue?: number, currentPercentile?: integer, percentChange?: number, percentileMap?: object, availableBenchmarks?: BenchmarkTypeData[], recommendedType?: string, benchmarkTime?: string, metricCurrentValue?: number, metricPercentChange?: number }
+- **GetChannelInformationResponse**: { channel_id: object, asset_id: integer, capabilities: object, categories?: Category[], comment?: object, metadata?: object }
+- **GetCreatorAccountInfoResponse**: { creatorAccountInfo?: object }
+- **GetCreatorContactResponse**: { creatorContact?: object }
+- **GetCreatorDevexEligibleRobuxResponse**: { eligibleRobux: integer, updatedUtc: string }
+- **GetCreatorEligibilityResponse**: { creatorEligibility: CreatorEligibilityEnum[], creatorTier: object, ageBracket: object, warnings: CreatorEligibilityWarningEnum[], warningMetadata: object, allowlistTier: CreatorTierEnum[], everyoneTierWithoutSubscription: boolean, countryCode: string }
+- **GetCreatorInvoiceReadinessResponse**: { isReady: boolean, hasAccountInfo: boolean, hasInvoicingContact: boolean, missingRequirements: CreatorInvoiceReadinessRequirement[] }
+- **GetCreatorMetadataResponse**: { isEligibleToCreate: boolean, isAllowedToCreateForAnyExperience: boolean }
+- **GetCreatorStreamNotificationsByUserResponse**: { creatorStreamNotifications: CreatorStreamNotification[], nextCursor: string }
+- **GetDashboardResponse**: { dashboard?: object }
+- **GetDeepCopyOperationStatusResponse**: { status: object, result?: object, operationError?: object }
+- **GetDeveloperSubscriptionPermissionResponse**: { canUserEditExperienceSubscription?: boolean }
+- **GetDeveloperSubscriptionPricingResponse**: { priceTierPrices?: object, revShareStatModels?: object }
+- **GetDeveloperSubscriptionProductsByUniverseResponse**: { developerSubscriptions?: DeveloperSubscriptionProductApiResponseModel[], previousCursor?: string, nextCursor?: string, hasMoreResults?: boolean }
+- **GetExperimentOperationStatusResponse**: { operation?: object }
+- **GetExperimentResponse**: { experiment?: object }
+- **GetExperimentStatsResponse**: { operation?: object }
+- **GetExperimentSummaryResponse**: { state: object, priceChangeBreakdown: object, experimentPopulationInMicroUnits: integer, projectedRevenueLift: integer, holdoutStartTime: string, allowStopHoldout: boolean, revenueLiftInMicroUnits: integer }
+- **GetFeedsResponse**: { feedItems?: MixedContentFeedItem[], meta?: object }
+- **GetGenerateMaterialOperationResponse**: { operationId?: string, status?: object, materials?: GeneratedMaterial[], error?: object }
+- **GetGiftingTradingStatusResponse**: { giftingTradingStatus: object }
+- **GetGroupEligibilityResponse**: { IsEligible: boolean }
+- **GetInsightResponse**: { insight?: object }
+- **GetInsightsResponse**: { insights?: Insight[], nextCursor?: string, previousCursor?: string }
+- **GetLiveEventsResponse**: { totalSize?: integer, nextPageToken?: string, analyticsEvent?: AnalyticsEvent[] }
+- **GetLookDetailResponseV2**: { look?: object, errorCode?: integer, errorDescription?: string, warnings?: LookApi.ErrorResponse[] }
+- **GetLooksByCuratorResponse**: { data?: PagedLook[], nextCursor?: string, previousCursor?: string }
+- **GetMatchmakingCustomizationFeatureFlagsResponse**: { featureFlags: MatchmakingCustomizationFeatureFlags }
+- **GetMatchmakingScoringConfigurationResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **GetMatchmakingScoringDefaultWeightsResponse**: { weights: { Invalid?: number, Occupancy?: number, Age?: number, Language?: number, Latency?: number, PreferredPlayers?: number, VoiceChat?: number, DeviceType?: number, PlayHistory?: number, TextChat?: number } }
+- **GetNotificationsAnalyticsResponse**: { overview: object, campaigns: object[] }
+- **GetPackageMetadata**: { assetId?: integer, assetVersionNumber?: integer, message?: string }
+- **GetPackageMetadataResponse**: { data?: GetPackageMetadata[] }
+- **GetPackageVersionNoteRequest**: { assetId?: integer, assetVersionNumber?: integer }
+- **GetPackageVersionNoteResponse**: { data?: PackageVersionNote[] }
+- **GetPlaceContributorsResponse**: { nextCursor?: string, hasMore?: boolean, contributors?: integer[] }
+- **GetPlaceSafetyStatusByIdResponse**: { placeSafetyStatus?: object }
+- **GetPlaceVersionHistoryResponse**: { nextCursor?: string, hasMore?: boolean, placeVersions?: PlaceVersion[] }
+- **GetRequirementsResponse**: { Requirements: Requirements[] }
+- **GetRestrictionResponse**: { is_restricted?: boolean, restriction_message?: string }
+- **GetSalesLimitInfoResponse**: { salesLimit: integer, hasLimitBeenReached: boolean }
+- **GetSavesResponse**: { totalCount: integer, saves: HydratedSave[] }
+- **GetScopesResponse**: { scopes?: Roblox_Opencloud_Scopeconfiguration_V2_Scope[], scopeTypes?: Roblox_Opencloud_Scopeconfiguration_V2_ScopeType[], targetTypes?: Roblox_Opencloud_Scopeconfiguration_V2_TargetType[], targetParts?: Roblox_Opencloud_Scopeconfiguration_V2_TargetPart[], operations?: Roblox_Opencloud_Scopeconfiguration_V2_Operation[], products?: Roblox_Opencloud_Scopeconfiguration_V2_Product[] }
+- **GetServiceEfficiencyPaymentMethodResponse**: { paymentProfile?: object }
+- **GetSessionPlacesWithVersionsResponse**: { places?: UniverseSessionMetadataService.Place[] }
+- **GetShopConfigResponse**: { shopId: integer, name: string, scope: Scope, entryPoints: EntryPoint[], notificationSettings: NotificationSetting[], outOfExperienceSummary: OutOfExperienceSummary, categories?: ShopsApi.Category[] }
+- **GetUniverseAgeEstimationStatusResponse**: { isAgeEstimationVerified: boolean, canInvitePlaytesters: boolean }
+- **GetUniverseAudienceReachResponse**: { universeAudienceReach: object, creatorReach: object, contentMaturity: object, refundablePublishingFee: object, expeditedPublishingFee: object, highlyEngagedPlayers: object, notices: AudienceReachNoticeKeyEnumNotice[] }
+- **GetUniverseChipStatusResponse**: { chipStatus: object, iconName: string, translatedStatus: string, variant: string }
+- **GetUniverseCreatorEligibilityResponse**: { creatorTier: object }
+- **GetUniverseEligibilityResponse**: { IsEligible: boolean }
+- **GetUniversePresetStateResponse**: { overallStatus?: string, categoryGroups?: CategoryGroupOutput[], remainingPublishes?: integer, hasRemainingPublishes?: boolean, setLevelViolation?: string, hasSetLevelViolation?: boolean }
+- **GetUploadMaterialAsyncResponse**: { operationId?: string, status?: object, materials?: GeneratedMaterial[], error?: object }
+- **GetVoteResponse**: { userVote?: boolean }
+- **GetWebhookConfigurationsByTargetIdResponse**: { webhookConfigurations: WebhookConfigurationResponse[] }
+- **gin.H**: object
+- **Google.Protobuf.WellKnownTypes.Empty**: object
+- **Google.Protobuf.WellKnownTypes.Timestamp**: { Seconds?: integer, Nanos?: integer }
+- **Google_Protobuf_WellKnownTypes_Empty**: object
+- **GrantPermissionError**: { assetId?: integer, code?: AssetPermissions.ErrorCode }
+- **Group**: { path?: string, createTime?: string, updateTime?: string, id?: string, displayName?: string, description?: string, owner?: string, memberCount?: integer, publicEntryAllowed?: boolean, locked?: boolean, verified?: boolean }
+- **GroupForumCategory**: { path?: string, createTime?: string, updateTime?: string, groupForumCategoryId?: string, displayName?: string, creator?: string, archiveTime?: string, archiver?: string }
+- **GroupForumComment**: { path?: string, groupForumCommentId?: string, message?: ContentMessage }
+- **GroupForumPost**: { path?: string, createTime?: string, updateTime?: string, pinned?: boolean, locked?: boolean, groupForumPostId?: string, title?: string, firstComment?: GroupForumComment, author?: string, archiveTime?: string, archiver?: string, commentCount?: integer }
+- **GroupInvitation**: { id: string, groupId: integer, recipientUserId: integer, senderUserId: integer, status: GroupInvitationStatus, roleIds: integer[], updatedAt: string }
+- **GroupInvitationCursorPageResponse**: { data: GroupInvitation[], nextPageCursor?: string, previousPageCursor?: string }
+- **GroupInvitationStatus**: enum Open | Accepted | Declined | Deleted
+- **GroupJoinRequest**: { path?: string, createTime?: string, user?: string }
+- **GroupMembership**: { path?: string, createTime?: string, updateTime?: string, user?: string, role?: string, roles?: string[] }
+- **GroupRole**: { path?: string, createTime?: string, updateTime?: string, id?: string, displayName?: string, description?: string, rank?: integer, memberCount?: integer, permissions?: GroupRole_RolePermissions }
+- **GroupRole_RolePermissions**: { viewWallPosts?: boolean, createWallPosts?: boolean, deleteWallPosts?: boolean, viewGroupShout?: boolean, createGroupShout?: boolean, changeRank?: boolean, acceptRequests?: boolean, exileMembers?: boolean, manageRelationships?: boolean, viewAuditLog?: boolean, spendGroupFunds?: boolean, advertiseGroup?: boolean, createAvatarItems?: boolean, manageAvatarItems?: boolean, manageGroupUniverses?: boolean, viewUniverseAnalytics?: boolean, createApiKeys?: boolean, manageApiKeys?: boolean, banMembers?: boolean, viewForums?: boolean, manageCategories?: boolean, createPosts?: boolean, lockPosts?: boolean, pinPosts?: boolean, removePosts?: boolean, createComments?: boolean, removeComments?: boolean, manageBlockedWords?: boolean, viewBlockedWords?: boolean, bypassSlowMode?: boolean }
+- **Hold**: { holdId: integer, currentCreator: object, targetCreator: object, resource: object, holdState: object, expirationAcknowledged: boolean, createdUtcTime: string, updatedUtcTime: string }
+- **HomepageThumbnail**: { homepageThumbnailId: string, assetId: integer, moderationStatus: object, personalizedConfigStatus: object, homepageThumbnailStatus: object }
+- **HomeSwimlaneRef**: { name?: string, displayName?: string, overrideCategoryPath?: string, categoryPath?: string }
+- **HomeTaxonomyNode**: { displayName?: string, categoryPath?: string, layout?: string, showChildCategoryRow?: boolean, swimlanes?: HomeSwimlaneRef[], defaultGrid?: object, children?: HomeTaxonomyNode[], thumbnail?: object }
+- **HydratedSave**: { owned: boolean, dateSaved: string, creatorStoreAsset: object }
+- **IncrementDataStoreEntryRequest**: { amount?: number, users?: string[], attributes?: object }
+- **IncrementEntryRequest**: { amount: integer }
+- **IncrementOrderedDataStoreEntryRequest**: { amount?: number }
+- **Insight**: { id?: string, universeId?: integer, insightType?: string, createdUtcTime?: string, recommendations?: Recommendation[], snoozeKey?: string, variant?: string, benchmarkEvidence?: object, percentChangeEvidence?: object, periodHighEvidence?: object, experienceQualityEvidence?: object, lowEndAndroidCrashRateEvidence?: object, summaryReportEvidence?: object, abuseReportEvidence?: object, metricsSummaryEvidence?: object, adsPerformanceEvidence?: object }
+- **InsightType**: enum INSIGHT_TYPE_INVALID | INSIGHT_TYPE_BENCHMARK | INSIGHT_TYPE_PERCENT_CHANGE | INSIGHT_TYPE_PERIOD_HIGH | INSIGHT_TYPE_EXPERIENCE_QUALITY | INSIGHT_TYPE_LOW_END_ANDROID_CRASH_RATE | INSIGHT_TYPE_SUMMARY_REPORT | INSIGHT_TYPE_PLAYER_FEEDBACK_REPORT | INSIGHT_TYPE_PLAYER_FEEDBACK_REPORT_7_DAYS | INSIGHT_TYPE_SUMMARY_REPORT_7_DAYS | INSIGHT_TYPE_PLAYER_FEEDBACK_REPORT_28_DAYS | INSIGHT_TYPE_UNIQUE_ABUSE_REPORT_SUBMITTERS_1K_PLAYTIME_HOURS | INSIGHT_TYPE_METRICS_SUMMARY | INSIGHT_TYPE_ADS_PERFORMANCE_7_DAYS | INSIGHT_TYPE_EXTENDED_SERVICES_COMPUTE | INSIGHT_TYPE_EXTENDED_SERVICES_VIDEO | INSIGHT_TYPE_PROMPT_CATEGORIES_SUMMARY
+- **Instance**: { path?: string, hasChildren?: boolean, engineInstance?: object }
+- **internal_controller_http_controller.CrashDumpListItem**: { dump_id?: string, engine_version?: string, place_id?: integer, place_version?: integer, server_uptime?: integer, timestamp?: string }
+- **internal_controller_http_controller.ListCrashDumpsResponse**: { data?: internal_controller_http_controller.CrashDumpListItem[], total?: integer }
+- **internal_controller_http_controller.QueryResultData**: { expires_at?: string, files?: internal_controller_http_controller.ResultFile[], format?: string, job_id?: string, row_count?: integer, state?: string, url_expires_at?: string }
+- **internal_controller_http_controller.QueryResultResponse**: { data?: internal_controller_http_controller.QueryResultData }
+- **internal_controller_http_controller.QueryStatusData**: { job_id?: string, state?: string }
+- **internal_controller_http_controller.QueryStatusResponse**: { data?: internal_controller_http_controller.QueryStatusData }
+- **internal_controller_http_controller.ResearcherRoleData**: { expires_at?: string, granted_at?: string, role?: string, state?: string }
+- **internal_controller_http_controller.ResearcherRolesData**: { roles?: internal_controller_http_controller.ResearcherRoleData[] }
+- **internal_controller_http_controller.ResearcherRolesResponse**: { data?: internal_controller_http_controller.ResearcherRolesData }
+- **internal_controller_http_controller.ResultFile**: { download_url?: string, name?: string }
+- **internal_controller_http_controller.SubmitQueryData**: { id?: string, state?: string }
+- **internal_controller_http_controller.SubmitQueryRequest**: { dataset: string, fields?: string[], query?: object }
+- **internal_controller_http_controller.SubmitQueryResponse**: { data?: internal_controller_http_controller.SubmitQueryData }
+- **InventoryItem**: { path?: string, assetDetails?: object, badgeDetails?: object, gamePassDetails?: object, privateServerDetails?: object, addTime?: string }
+- **ItemIdentifier**: { type: ShopsApi.ProductType, id: string }
+- **LaunchRestartResponse**: { id?: string, playersImpacted?: integer, instancesImpacted?: integer }
+- **ListAdvertisableUniversesResponse**: { advertisableUniverses: AdvertisableUniverse[] }
+- **ListAffiliateLinksResponse**: { affiliateLinks: AffiliateLink[], totalCount: integer, nextPageToken?: string }
+- **ListAllBetaFeaturesResponse**: { betaFeatures: BetaFeatureDto[], cursor?: string }
+- **ListAllPluginMetadataResponse**: { pluginMetadata: PluginMetadataDto[], cursor?: string }
+- **ListAssetQuotasResponse**: { assetQuotas?: AssetQuota[], nextPageToken?: string }
+- **ListAssetVersionsResponse**: { assetVersions?: AssetVersion[], nextPageToken?: string }
+- **ListBillingAccountsResponse**: { billingAccounts?: BillingAccount[], nextPageToken?: string }
+- **ListCampaignAdsResponse**: { ads: CampaignAd[], nextPageToken?: string }
+- **ListCampaignsResponse**: { campaigns?: Campaign[], nextPageToken?: string }
+- **ListClientLogsResponse**: { clientLogs?: ClientLog[], nextPageToken?: string }
+- **ListCreativesResponse**: { creatives?: Creative[], nextPageToken?: string }
+- **ListDashboardsResponse**: { dashboards?: DashboardMetadata[], nextPageToken?: string, capabilities?: object }
+- **ListDataStoreEntriesResponse**: { dataStoreEntries?: DataStoreEntry[], nextPageToken?: string }
+- **ListDataStoreEntryRevisionsResponse**: { dataStoreEntries?: DataStoreEntry[], nextPageToken?: string }
+- **ListDataStoresResponse**: { dataStores?: DataStores.DataStore[], nextPageToken?: string }
+- **ListDeveloperProductConfigsV2Response**: { developerProducts: DeveloperProductConfigV2[], nextPageToken: string }
+- **ListEntriesResponse**: { entries?: Entry[], nextPageToken?: string }
+- **ListExperimentProductDetailsResponse**: { products: ExperimentProductDetail[], nextPageToken: string }
+- **ListExperimentsResponse**: { experiments?: ExperimentSummary[], total?: integer }
+- **ListGamePassConfigsByUniverseResponse**: { gamePasses: GamePassConfigV2[], nextPageToken: string }
+- **ListGameServerLogsResponse**: { gameServerLogs?: GameServerLog[], nextPageToken?: string }
+- **ListGameServersResponse**: { gameServers?: GameServer[], nextPageToken?: string, previousPageToken?: string, totalCount?: integer, shutdownServersFetchError?: boolean, activeServersFetchError?: boolean }
+- **ListGameServerTasksResponse**: { tasks?: GameServerTaskResponse[], nextPageToken?: string }
+- **ListGroupForumCategoriesResponse**: { groupForumCategories?: GroupForumCategory[], nextPageToken?: string }
+- **ListGroupForumCommentsResponse**: { groupForumComments?: GroupForumComment[], nextPageToken?: string }
+- **ListGroupForumPostsResponse**: { groupForumPosts?: GroupForumPost[], nextPageToken?: string }
+- **ListGroupJoinRequestsResponse**: { groupJoinRequests?: GroupJoinRequest[], nextPageToken?: string }
+- **ListGroupMembershipsResponse**: { groupMemberships?: GroupMembership[], nextPageToken?: string }
+- **ListGroupRolesResponse**: { groupRoles?: GroupRole[], nextPageToken?: string }
+- **ListInvalidTargetsResponse**: { invalidTargets: Creator[] }
+- **ListInventoryItemsResponse**: { inventoryItems?: InventoryItem[], nextPageToken?: string }
+- **ListLuauExecutionSessionTaskLogsResponse**: { luauExecutionSessionTaskLogs?: LuauExecutionSessionTaskLog[], nextPageToken?: string }
+- **ListMatchmakingPlayerAttributeDefinitionsResponse**: { playerAttributeSchema?: MatchmakingPlayerAttributeDefinition[] }
+- **ListMatchmakingScoringConfigurationsResponse**: { scoringConfigurations: MatchmakingScoringConfiguration[] }
+- **ListMatchmakingServerAttributeDefinitionsResponse**: { serverAttributeSchema?: MatchmakingServerAttributeDefinition[] }
+- **ListMemoryStoreHashMapItemsResponse**: { items?: MemoryStoreHashMapItem[], nextPageToken?: string }
+- **ListMemoryStoreSortedMapItemsResponse**: { items?: MemoryStoreSortedMapItem[], nextPageToken?: string }
+- **ListOrderedDataStoreEntriesResponse**: { orderedDataStoreEntries?: OrderedDataStoreEntry[], nextPageToken?: string }
+- **ListPaymentActivitiesResponse**: { activities: PaymentActivity[], nextPageToken?: string }
+- **ListPaymentProfilesResponse**: { paymentProfiles?: PaymentProfile[] }
+- **ListPlaceMatchmakingScoringConfigurationsResponse**: { placeScoringConfigurations: object }
+- **ListRestartStatusesResponse**: { restartStatuses?: object }
+- **ListRevisionsResponse**: { revisions?: RevisionResponse[] }
+- **ListScheduledNotificationsResponse**: { notifications?: ScheduledNotificationResource[], nextPageToken?: string }
+- **ListShopItemsResponse**: { items: ShopItem[], categories: ShopsApi.Category[], nextPageToken?: string }
+- **ListShopsByScopeResponse**: { shops: ShopOverview[] }
+- **LogMessage**: { message?: string, createTime?: string, messageType?: object }
+- **LookApi.ErrorResponse**: { errorCode?: integer, errorDescription?: string, warnings?: LookApi.ErrorResponse[] }
+- **LookFavoriteResponse**: { isFavorited?: boolean }
+- **LuauExecutionSessionTask**: { path?: string, createTime?: string, updateTime?: string, user?: string, state?: object, script?: string, timeout?: string, error?: object, output?: object, binaryInput?: string, enableBinaryOutput?: boolean, binaryOutputUri?: string }
+- **LuauExecutionSessionTaskBinaryInput**: { path?: string, size?: integer, uploadUri?: string }
+- **LuauExecutionSessionTaskLog**: { path?: string, messages?: string[], structuredMessages?: LogMessage[] }
+- **MarketplaceFiatService.CreatorStoreProduct**: { path?: string, basePrice?: object, purchasePrice?: object, published?: boolean, restrictions?: string[], purchasable?: boolean, userSeller?: string, groupSeller?: string, modelAssetId?: string, pluginAssetId?: string, audioAssetId?: string, decalAssetId?: string, meshPartAssetId?: string, videoAssetId?: string, fontFamilyAssetId?: string }
+- **MarketplaceFiatService.Models.PriceFilter**: enum Invalid | All | FreeOnly | PaidOnly
+- **MarketplacePublishingRequirementsApi.GetRequirementsResponse**: { publishing?: object, verification?: object, sellerOnboarding?: object, pricing?: object, openUse?: object, roles?: object, assetConfigMetadata?: object, quotas?: QuotaModel[] }
+- **MarketplaceType**: enum Invalid | Creator
+- **MatchmakingAttributeAggregation**: { aggregationFunction?: AttributeAggregationFunction }
+- **MatchmakingAttributeDataType**: enum Invalid | Bool | Number | String
+- **MatchmakingAttributeReference**: { id?: string }
+- **MatchmakingAttributeValue**: { boolValue?: boolean, numericValue?: number, stringValue?: string, type?: MatchmakingAttributeValueType }
+- **MatchmakingAttributeValueLocation**: { locationCase?: MatchmakingAttributeValueLocationCase, dataStoreLocation?: DataStoreLocation }
+- **MatchmakingAttributeValueLocationCase**: enum Invalid | DataStoreLocation
+- **MatchmakingAttributeValueType**: enum Invalid | Bool | Number | String
+- **MatchmakingCategoricalAttributeComparisonType**: enum Invalid | EqualityToPlayer | EqualityToConstant
+- **MatchmakingCustomizationFeatureFlags**: { isMatchmakingCustomizationAllowed: boolean, isMatchmakingCustomizationExperimentsAllowed: boolean, isMatchmakingTextChatSignalEnabled: boolean }
+- **MatchmakingNumericalAttributeComparisonType**: enum Invalid | AbsoluteDifferentToPlayer | AbsoluteDifferentToConstant
+- **MatchmakingPlayerAttributeDefinition**: { id: string, universeId?: integer, name: string, dataType?: MatchmakingAttributeDataType, defaultValue?: MatchmakingAttributeValue, attributeValueLocation: MatchmakingAttributeValueLocation, createdTime?: string, updatedTime?: string }
+- **MatchmakingScoringConfiguration**: { id: string, name: string, signalWeights: { Invalid?: MatchmakingSignalWeightConfiguration, Occupancy?: MatchmakingSignalWeightConfiguration, Age?: MatchmakingSignalWeightConfiguration, Language?: MatchmakingSignalWeightConfiguration, Latency?: MatchmakingSignalWeightConfiguration, PreferredPlayers?: MatchmakingSignalWeightConfiguration, VoiceChat?: MatchmakingSignalWeightConfiguration, DeviceType?: MatchmakingSignalWeightConfiguration, PlayHistory?: MatchmakingSignalWeightConfiguration, TextChat?: MatchmakingSignalWeightConfiguration }, customSignals: object, createdTime: string, updatedTime: string }
+- **MatchmakingScoringConfigurationTemplate**: enum NotApplicable | UseDefault
+- **MatchmakingServerAttributeDefaultValue**: { sourceCase?: MatchmakingServerAttributeDefaultValueSourceCase, constant?: MatchmakingAttributeValue, playerAttributeReference?: MatchmakingAttributeReference }
+- **MatchmakingServerAttributeDefaultValueSourceCase**: enum Invalid | Constant | PlayerAttributeReference
+- **MatchmakingServerAttributeDefinition**: { id: string, universeId?: integer, name: string, dataType?: MatchmakingAttributeDataType, defaultValue?: MatchmakingServerAttributeDefaultValue, createdTime?: string, updatedTime?: string }
+- **MatchmakingSignalCurveType**: enum Invalid | PositiveLinear | NegativeLinear

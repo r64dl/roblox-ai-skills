@@ -1,0 +1,305 @@
+# Schemas 3
+
+Generated from the Roblox Open Cloud OpenAPI file in creator-docs (CC BY 4.0). Base URL https://apis.roblox.com. `?` marks an optional parameter.
+
+- **Roblox.ItemConfiguration.Api.Models.Request.PublishCollectibleItemRequest**: { idempotencyToken?: string, targetId?: integer, targetType?: integer, publishingType?: integer, agreedPublishingFee?: integer, creatorUserId?: integer, creatorGroupId?: integer, publisherUserId?: integer, quantity?: integer, quantityLimitPerUser?: integer, resaleRestriction?: integer, priceInRobux?: integer, priceOffset?: integer, optOutFromRegionalPricing?: boolean, isFree?: boolean, saleLocationConfiguration?: Roblox.ItemConfiguration.Api.Models.Request.CollectiblesSaleLocationConfigurationModel, name?: string, description?: string, onSaleTime?: string, offSaleTime?: string, agreementId?: string }
+- **Roblox.ItemConfiguration.Api.Models.Request.UpdateCollectibleItemRequest**: { saleLocationConfiguration?: Roblox.ItemConfiguration.Api.Models.Request.CollectiblesSaleLocationConfigurationModel, saleStatus?: integer, quantityLimitPerUser?: integer, resaleRestriction?: integer, priceInRobux?: integer, priceOffset?: integer, optOutFromRegionalPricing?: boolean, isFree?: boolean, onSaleTime?: string, offSaleTime?: string }
+- **Roblox.ItemConfiguration.Api.Models.Request.UpdateItemDisplayInformationRequest**: { targetType?: integer, targetId?: string, name?: string, description?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.AllowedItemTypesForActionResponse**: { allowedAssetTypes?: string[], allowedBundleTypes?: string[] }
+- **Roblox.ItemConfiguration.Api.Models.Response.AvatarItemUpdate.CreateAvatarItemUpdateContextResponse**: { operationId?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Bundle.BundleMetadataResponse**: { isBundlesControllerEnabled?: boolean, isBundlesCreationEnabled?: boolean, isBundlesPublishingEnabled?: boolean, allowedBundleTypeSettings?: object, isGroupBundlesUploadEnabled?: boolean }
+- **Roblox.ItemConfiguration.Api.Models.Response.Bundle.CreateBundleContextResponse**: { operationId?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Bundle.CreateBundleResponse**: { creationStatusId?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Bundle.GetBundleCreationStatusResponse**: { bundleId?: integer, status?: integer }
+- **Roblox.ItemConfiguration.Api.Models.Response.CategoryNode**: { webStableId?: string, id?: string, name?: string, isPublishable?: boolean, assetTypeIds?: integer[], bundleTypeIds?: integer[], children?: Roblox.ItemConfiguration.Api.Models.Response.CategoryNode[] }
+- **Roblox.ItemConfiguration.Api.Models.Response.Collectibles.PriceFloorResponse**: { priceFloorInRobux?: integer, displayName?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Collectibles.RestockCollectibleItemResponse**: { newTotalQuantity?: integer }
+- **Roblox.ItemConfiguration.Api.Models.Response.Collectibles.RestockEligibilityResponse**: { isRestockingEnabled?: boolean, isEligible?: boolean, ineligibilityReason?: integer, hasBeenRestocked?: boolean, totalRestockedQuantity?: integer, maxRestockQuantityPerOperation?: integer }
+- **Roblox.ItemConfiguration.Api.Models.Response.Collectibles.RestockingFeeResponse**: { restockingFeeInRobux?: integer, unitRestockingFeeInRobux?: integer }
+- **Roblox.ItemConfiguration.Api.Models.Response.Folder.CreateFolderResponse**: { folderId?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Folder.GetFolderItemsResponse**: { items?: Roblox.ItemConfiguration.Api.Models.Folder.FolderItemDetails[], nextCursor?: string, prevCursor?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.Folder.GetFoldersResponse**: { folders?: Roblox.ItemConfiguration.Api.Models.Folder.Folder[] }
+- **Roblox.ItemConfiguration.Api.Models.Response.GetCategoriesResponse**: { categoriesVersionId?: string, categories?: Roblox.ItemConfiguration.Api.Models.Response.CategoryNode[] }
+- **Roblox.ItemConfiguration.Api.Models.Response.GetItemsByTokenResponse**: { items?: Roblox.ItemConfiguration.Api.MarketplaceItem[], nextCursor?: string, prevCursor?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.GetPriceFloorResponse**: { priceFloor?: integer, paidItemPublishingFee?: Roblox.ItemConfiguration.Api.Models.Response.PublishingFeeInfo, freeItemPublishingFee?: Roblox.ItemConfiguration.Api.Models.Response.PublishingFeeInfo }
+- **Roblox.ItemConfiguration.Api.Models.Response.GroupInfo**: { id?: integer, name?: string }
+- **Roblox.ItemConfiguration.Api.Models.Response.IsActionAllowedForItemTypeResponse**: { isActionAllowed?: boolean, metadataPermissions?: object }
+- **Roblox.ItemConfiguration.Api.Models.Response.PublishingFeeInfo**: { publishingFeeInRobux?: integer, publishingFeeType?: integer, displayName?: string }
+- **Roblox.ItemConfiguration.Api.PublishCollectibleItemResponse**: { status?: integer }
+- **Roblox.ItemConfiguration.Api.PublishingFeePreviewResponse**: { publishingFeeInRobux?: integer, publishingFeeType?: integer }
+- **Roblox.ItemConfiguration.Api.PublishingFeeResponse**: { publishingFeeInRobux?: integer, unitPublishingFeeInRobux?: integer, isDynamicFeeEnabled?: boolean, publishingFeeType?: integer }
+- **Roblox.ItemConfiguration.Api.RegionalPrice**: { priceInRobux?: integer, countryIso2Code?: string }
+- **Roblox.ItemConfiguration.Api.RevenueSplit**: { creatorSplitPercentage?: integer, sellerSplitPercentage?: integer, marketplaceSplitPercentage?: integer, resellerSplitPercentage?: integer, ipHolderSplitPercentage?: integer }
+- **Roblox.ItemConfiguration.Api.RevenueSplitTier**: { priceFloorMultiplierLowerBound?: number, priceFloorMultiplierUpperBound?: number, revenueSplits?: Roblox.ItemConfiguration.Api.RevenueSplit }
+- **Roblox.ItemConfiguration.Api.ScheduledPublishingSettings**: { scheduledPublishMaxTimeInAdvanceTimeSpan?: string, scheduledPublishMinDurationTimeSpan?: string }
+- **Roblox.ItemConfiguration.Api.TargetModel**: { targetType?: integer, targetId?: string }
+- **Roblox.Locale.Api.CountryRegion**: { code?: string, name?: string, displayName?: string }
+- **Roblox.Locale.Api.CountryRegionListResponse**: { countryRegionList?: Roblox.Locale.Api.CountryRegion[] }
+- **Roblox.Locale.Api.Language**: { id?: integer, name?: string, nativeName?: string, languageCode?: string, isRightToLeft?: boolean }
+- **Roblox.Locale.Api.SetSupportedLocaleForUserRequest**: { supportedLocaleCode?: string }
+- **Roblox.Locale.Api.SuccessResponse**: { success?: boolean }
+- **Roblox.Locale.Api.SupportedLocale**: { id?: integer, locale?: string, name?: string, nativeName?: string, language?: Roblox.Locale.Api.Language }
+- **Roblox.Locale.Api.SupportedLocaleLocus**: { locale?: Roblox.Locale.Api.SupportedLocale, isEnabledForFullExperience?: boolean, isEnabledForSignupAndLogin?: boolean, isEnabledForInGameUgc?: boolean }
+- **Roblox.Locale.Api.SupportedLocalesResponse**: { supportedLocales?: Roblox.Locale.Api.SupportedLocale[] }
+- **Roblox.Locale.Api.UserLocaleResponse**: { supportedLocale?: Roblox.Locale.Api.SupportedLocale, nativeLanguage?: Roblox.Locale.Api.Language }
+- **Roblox.Locale.Api.UserLocalizationLocusLocalesResponse**: { signupAndLogin?: Roblox.Locale.Api.SupportedLocale, generalExperience?: Roblox.Locale.Api.SupportedLocale, ugc?: Roblox.Locale.Api.SupportedLocale, showRobloxTranslations?: boolean }
+- **Roblox.Localization.Client.LanguageFamily**: { id?: integer, name?: string, nativeName?: string, languageCode?: string, isRightToLeft?: boolean }
+- **Roblox.Localization.Client.SupportedLocale**: { id?: integer, locale?: string, localeCode?: string, name?: string, nativeName?: string, language?: Roblox.Localization.Client.LanguageFamily }
+- **Roblox.LocalizationTables.Api.AssetEntry**: { sourceAssetId?: integer, sourceAssetVersion?: string, assetType?: integer, assetClass?: integer, assetProp?: integer, translations?: Roblox.LocalizationTables.Api.Translation[], creator?: Roblox.LocalizationTables.Api.Translator, gameLocations?: Roblox.InGameContentTables.Client.GameLocation[], createdTime?: string }
+- **Roblox.LocalizationTables.Api.AutoLocalizationMetadataResponse**: { isReactVersionEnabledForAutoLocalizationSettings?: boolean, isTabbedUIEnabledForConfigureLocalizationPage?: boolean, isAutomaticTranslationToggleUIEnabled?: boolean, isAutomaticTranslationQuotaUIEnabled?: boolean }
+- **Roblox.LocalizationTables.Api.AutoScrapeEntry**: { context?: string, source?: string, screenshot?: string, meta?: Roblox.LocalizationTables.Api.AutoScrapeEntryMetadata }
+- **Roblox.LocalizationTables.Api.AutoScrapeEntryMetadata**: { text?: string, userId?: integer, osPlatform?: string, sessionId?: string, matchedEntry?: Roblox.LocalizationTables.Api.MatchedEntry }
+- **Roblox.LocalizationTables.Api.CreateTableRequest**: { name?: string, ownerType?: string, ownerId?: integer }
+- **Roblox.LocalizationTables.Api.CreateTableResponse**: { id?: string, assetId?: integer }
+- **Roblox.LocalizationTables.Api.CursorEntryIdentifier**: { cursor?: string, identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, count?: integer, sortOrder?: string }
+- **Roblox.LocalizationTables.Api.Entry**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, metadata?: Roblox.LocalizationTables.Api.EntryMetadata, translations?: Roblox.LocalizationTables.Api.Translation[], createdTime?: string }
+- **Roblox.LocalizationTables.Api.EntryIdentifier**: { key?: string, context?: string, source?: string, entryFormat?: string }
+- **Roblox.LocalizationTables.Api.EntryIdentifierWithTranslation**: { translation?: Roblox.LocalizationTables.Api.Translation, key?: string, context?: string, source?: string, entryFormat?: string }
+- **Roblox.LocalizationTables.Api.EntryMetadata**: { example?: string, gameLocations?: Roblox.InGameContentTables.Client.GameLocation[], entryFormat?: string }
+- **Roblox.LocalizationTables.Api.EntryOperationLimits**: { maxContextLength?: integer, maxKeyLength?: integer, maxSourceLength?: integer, maxExampleLength?: integer, maxGameLocationPathLength?: integer }
+- **Roblox.LocalizationTables.Api.EntryTranslationFeedback**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifierWithTranslation, feedbackCount?: integer, playerSuggestionText?: string[], reasons?: string[], robloxSuggestionText?: string }
+- **Roblox.LocalizationTables.Api.EntryTranslationHistoryPaged**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, history?: Roblox.LocalizationTables.Api.TranslationHistory[], nextCursor?: string }
+- **Roblox.LocalizationTables.Api.Error**: { errorCode?: integer, errorMessage?: string }
+- **Roblox.LocalizationTables.Api.FailedEntry**: { error?: Roblox.LocalizationTables.Api.Error, identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, metadata?: Roblox.LocalizationTables.Api.EntryMetadata, translations?: Roblox.LocalizationTables.Api.Translation[], createdTime?: string }
+- **Roblox.LocalizationTables.Api.FailedEntryTranslationHistoryPaged**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, count?: integer, error?: Roblox.LocalizationTables.Api.Error }
+- **Roblox.LocalizationTables.Api.GameAutolocalizationInformationResponse**: { isAutolocalizationEnabled?: boolean, isAutomaticEntriesSettingEnabled?: boolean, isAutomaticEntriesDeletionEnabled?: boolean, shouldUseLocalizationTable?: boolean, autoLocalizationTableId?: string, sourceLanguage?: string, assetId?: integer, shouldUseImageLocalizationTable?: boolean, isAutoLocalizationForImageEnabled?: boolean }
+- **Roblox.LocalizationTables.Api.GetLimitsResponse**: { entryOperationLimits?: Roblox.LocalizationTables.Api.EntryOperationLimits, tableOperationLimits?: Roblox.LocalizationTables.Api.TableOperationLimits }
+- **Roblox.LocalizationTables.Api.GetTableAssetEntriesPagedResponse**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.LocalizationTables.Api.AssetEntry[] }
+- **Roblox.LocalizationTables.Api.GetTableEntriesPagedResponse**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.LocalizationTables.Api.Entry[] }
+- **Roblox.LocalizationTables.Api.GetTableEntriesTranslationFeedbackRequest**: { sourceLocale?: string, entries?: Roblox.LocalizationTables.Api.EntryIdentifierWithTranslation[] }
+- **Roblox.LocalizationTables.Api.GetTableEntriesTranslationFeedbackResponse**: { tableId?: string, entries?: Roblox.LocalizationTables.Api.EntryTranslationFeedback[] }
+- **Roblox.LocalizationTables.Api.GetTableEntriesTranslationHistoryRequest**: { locale?: string, entries?: Roblox.LocalizationTables.Api.CursorEntryIdentifier[], sourceType?: string }
+- **Roblox.LocalizationTables.Api.GetTableEntriesTranslationHistoryResponse**: { tableId?: string, locale?: string, entries?: Roblox.LocalizationTables.Api.EntryTranslationHistoryPaged[], failedEntries?: Roblox.LocalizationTables.Api.FailedEntryTranslationHistoryPaged[] }
+- **Roblox.LocalizationTables.Api.GetTableEntryCountResponse**: { id?: string, entryCount?: integer }
+- **Roblox.LocalizationTables.Api.GetTableResponse**: { id?: string, name?: string, ownerType?: string, ownerId?: integer, assetId?: integer }
+- **Roblox.LocalizationTables.Api.IngestAutoScrapedContentForGameRequest**: { entries?: Roblox.LocalizationTables.Api.AutoScrapeEntry[], metadata?: Roblox.LocalizationTables.Api.IngestContentMetadata }
+- **Roblox.LocalizationTables.Api.IngestContentMetadata**: { placeInformation?: Roblox.LocalizationTables.Api.IngestContentMetadataPlaceInformation }
+- **Roblox.LocalizationTables.Api.IngestContentMetadataPlaceInformation**: { placeId?: integer, placeVersionNumber?: integer }
+- **Roblox.LocalizationTables.Api.MatchedEntry**: { source?: string, matchedParamIndex?: integer }
+- **Roblox.LocalizationTables.Api.ModifiedEntry**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, translations?: Roblox.LocalizationTables.Api.Translation[] }
+- **Roblox.LocalizationTables.Api.PatchEntry**: { identifier?: Roblox.LocalizationTables.Api.EntryIdentifier, metadata?: Roblox.LocalizationTables.Api.EntryMetadata, translations?: Roblox.LocalizationTables.Api.PatchTranslation[], delete?: boolean }
+- **Roblox.LocalizationTables.Api.PatchTranslation**: { locale?: string, translationText?: string, delete?: boolean, changeAgent?: Roblox.Localizationtables.Localizationtables.V1.ChangeAgent, updatedTime?: string }
+- **Roblox.LocalizationTables.Api.RaiseEventForAutoScrapedEntriesCleanupRequest**: { maxAgeForFlush?: string }
+- **Roblox.LocalizationTables.Api.SetAutolocalizationSettingsForGameRequest**: { isAutolocalizationEnabled?: boolean, isAutomaticEntriesSettingEnabled?: boolean, isAutomaticEntriesDeletionsEnabled?: boolean, shouldUseLocalizationTable?: boolean, shouldUseImageLocalizationTable?: boolean, isAutoLocalizationForImageEnabled?: boolean }
+- **Roblox.LocalizationTables.Api.SetAutolocalizationTableForGameRequest**: { tableId?: string }
+- **Roblox.LocalizationTables.Api.TableOperationLimits**: { maxEntriesPerUpdate?: integer }
+- **Roblox.LocalizationTables.Api.Translation**: { locale?: string, translationText?: string, translator?: Roblox.LocalizationTables.Api.Translator, updatedTime?: string, feedbackCount?: integer }
+- **Roblox.LocalizationTables.Api.TranslationHistory**: { translationText?: string, translator?: Roblox.LocalizationTables.Api.Translator, created?: string }
+- **Roblox.LocalizationTables.Api.Translator**: { id?: integer, agentType?: string }
+- **Roblox.LocalizationTables.Api.UpdateTableContentsRequest**: { name?: string, entries?: Roblox.LocalizationTables.Api.PatchEntry[] }
+- **Roblox.LocalizationTables.Api.UpdateTableContentsResponse**: { failedEntriesAndTranslations?: Roblox.LocalizationTables.Api.FailedEntry[], modifiedEntriesAndTranslations?: Roblox.LocalizationTables.Api.ModifiedEntry[] }
+- **Roblox.Localizationtables.Localizationtables.V1.ChangeAgent**: { ChangeAgentType?: string, Id?: string, OptionalIdCase?: string }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetPurchaserPaymentsResponse**: { purchaserPayments?: Roblox.MarketplaceFiat.Shared.V1Beta1.PurchaserPayment[], pageInfo?: Roblox.MarketplaceFiat.Shared.V1Beta1.PageResponseInfo }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetSellerAccountBalanceResponse**: { totalBalance?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, availableBalance?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, pendingBalance?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetSellerFiatProductsResponse**: { fiatProducts?: Roblox.MarketplaceFiat.Shared.V1Beta1.FiatProduct[], pageInfo?: Roblox.MarketplaceFiat.Shared.V1Beta1.PageResponseInfo }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetSellerPaymentsResponse**: { sellerPayments?: Roblox.MarketplaceFiat.Shared.V1Beta1.SellerPayment[], pageInfo?: Roblox.MarketplaceFiat.Shared.V1Beta1.PageResponseInfo }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetSellerPayoutsResponse**: { payouts?: Roblox.MarketplaceFiat.Shared.V1Beta1.Payout[], pageInfo?: Roblox.MarketplaceFiat.Shared.V1Beta1.PageResponseInfo }
+- **Roblox.MarketplaceFiat.MarketplaceFiatAccountService.V1Beta1.GetSellerPayoutsTotalResponse**: { totalPayoutAmount?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, totalPendingPayoutAmount?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.BasePayment**: { productKey?: Roblox.MarketplaceFiat.Shared.V1Beta1.FiatProductKey, productName?: string, totalAmount?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, paymentDateTime?: string, purchaseChargeStatus?: Roblox.MarketplaceFiat.Shared.V1Beta1.PurchaseChargeStatus }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.Decimal**: { significand?: integer, exponent?: integer }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.FiatProduct**: { productKey?: Roblox.MarketplaceFiat.Shared.V1Beta1.FiatProductKey, price?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, purchasablePerSeller?: boolean, restrictions?: Roblox.Marketplacepublishing.Marketplacepublishingrequirementsservice.V1Beta1.Restriction[], purchasable?: boolean, seller?: Roblox.MarketplaceFiat.Shared.V1Beta1.Seller, isFree?: boolean }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.FiatProductKey**: { productNamespace?: Roblox.Payments.Shared.V1.ProductNamespace, productType?: Roblox.MarketplaceFiat.Shared.V1Beta1.ProductType, productTargetId?: string }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.Money**: { currencyCode?: string, quantity?: Roblox.MarketplaceFiat.Shared.V1Beta1.Decimal }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.PageResponseInfo**: { nextCursor?: string, hasMore?: boolean, previousCursor?: string }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.Payout**: { amount?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money, status?: Roblox.Payments.Shared.V1.PayoutStatus, payoutDateTime?: string }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.ProductType**: enum PRODUCT_TYPE_INVALID | PRODUCT_TYPE_AUDIO | PRODUCT_TYPE_MODEL | PRODUCT_TYPE_DECAL | PRODUCT_TYPE_PLUGIN | PRODUCT_TYPE_MESH_PART | PRODUCT_TYPE_VIDEO | PRODUCT_TYPE_FONT_FAMILY | PRODUCT_TYPE_PUBLIC_AUDIO_DISTRIBUTION
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.PurchaseChargeStatus**: enum PURCHASE_CHARGE_STATUS_INVALID | PURCHASE_CHARGE_STATUS_SUCCESS | PURCHASE_CHARGE_STATUS_REFUND | PURCHASE_CHARGE_STATUS_CHARGEBACK
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.PurchasePriceFilter**: enum PURCHASE_PRICE_FILTER_INVALID | PURCHASE_PRICE_FILTER_ALL | PURCHASE_PRICE_FILTER_FREE_ONLY | PURCHASE_PRICE_FILTER_PAID_ONLY
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.Purchaser**: { entity?: Roblox.Global.Ids.V1.EntityId }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.PurchaserPayment**: { basePayment?: Roblox.MarketplaceFiat.Shared.V1Beta1.BasePayment, seller?: Roblox.MarketplaceFiat.Shared.V1Beta1.Seller, sellerName?: string }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.Seller**: { entity?: Roblox.Global.Ids.V1.EntityId }
+- **Roblox.MarketplaceFiat.Shared.V1Beta1.SellerPayment**: { basePayment?: Roblox.MarketplaceFiat.Shared.V1Beta1.BasePayment, purchaser?: Roblox.MarketplaceFiat.Shared.V1Beta1.Purchaser, purchaserName?: string, netAmount?: Roblox.MarketplaceFiat.Shared.V1Beta1.Money }
+- **Roblox.Marketplacepublishing.Marketplacepublishingrequirementsservice.V1Beta1.Restriction**: enum RESTRICTION_INVALID | RESTRICTION_AUTHORIZATION | RESTRICTION_VERIFICATION | RESTRICTION_QUOTA | RESTRICTION_ASSET_TYPE | RESTRICTION_SAFETY_STATUS | RESTRICTION_KILL_SWITCH | RESTRICTION_SELLER_ACCOUNT_NOT_ONBOARDED | RESTRICTION_SELLER_ACCOUNT_RESTRICTED | RESTRICTION_UNSUPPORTED_ASSET_OWNER | RESTRICTION_CHARGEBACKS | RESTRICTION_MODERATION | RESTRICTION_MODERATION_HISTORY | RESTRICTION_ASSET_MODERATION | RESTRICTION_AUDIO_DURATION | RESTRICTION_PACKAGES | RESTRICTION_COMPOSITE_ASSET_SUBCOMPONENTS_RESTRICTED | RESTRICTION_PRICED_ASSET | RESTRICTION_RIGHTS_CLAIM | RESTRICTION_COMPOSITE_ASSET_SUBCOMPONENTS_ELIGIBILITY_PENDING | RESTRICTION_UNSUPPORTED_SELLER_COUNTRY | RESTRICTION_COMPOSITE_ASSET_LATEST_VERSION_UNVERIFIED | RESTRICTION_COMPOSITE_ASSET_BROKEN_UNKNOWN_PERMISSIONS | RESTRICTION_COMPOSITE_ASSET_BROKEN_DEPENDENCIES_LIMIT | RESTRICTION_COMPOSITE_ASSET_BROKEN_REFERENCED_ASSET_NOT_FOUND | RESTRICTION_NOT_ORIGINAL_CREATOR_OF_GROUP_ASSET | RESTRICTION_COMPOSITE_ASSET_REVERTED_TO_UNEVALUATED_VERSION | RESTRICTION_TWO_STEP_VERIFICATION | RESTRICTION_AGE_VERIFICATION | RESTRICTION_SOCIAL_LINK_CREATE | RESTRICTION_SOCIAL_LINK_VIEW | RESTRICTION_NO_PUBLISHED_VERSION
+- **Roblox.MarketplaceTopicDiscovery.TopicDiscoveryService.V1Beta1.AvatarItem**: { TargetId?: integer, ItemType?: integer }
+- **Roblox.MarketplaceTopicDiscovery.TopicDiscoveryService.V1Beta1.Error**: { Message?: string, Code?: integer }
+- **Roblox.OpenCloud.Cloud.V2.ListUserRestrictionLogsResponse**: { logs?: Roblox.OpenCloud.Cloud.V2.UserRestrictionLog[], nextPageToken?: string }
+- **Roblox.OpenCloud.Cloud.V2.ListUserRestrictionsResponse**: { userRestrictions?: Roblox.OpenCloud.Cloud.V2.UserRestriction[], nextPageToken?: string }
+- **Roblox.OpenCloud.Cloud.V2.UserRestriction**: { path?: string, updateTime?: string, user?: string, gameJoinRestriction?: object }
+- **Roblox.OpenCloud.Cloud.V2.UserRestrictionLog**: { user?: string, place?: string, moderator?: object, createTime?: string, active?: boolean, startTime?: string, duration?: string, privateReason?: string, displayReason?: string, restrictionType?: object, excludeAltAccounts?: boolean }
+- **Roblox.Paging.CursoredPagedResult_Roblox.Friends.Api.Models.Response.FriendResponse_**: { PreviousCursor?: string, PageItems?: Roblox.Friends.Api.Models.Response.FriendResponse[], NextCursor?: string, HasMore?: boolean }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.BasePrice**: { id?: string, amount?: Roblox.PaidAccess.FiatPaidAccessService.V1.Money, payoutAmount?: Roblox.PaidAccess.FiatPaidAccessService.V1.Money, payoutPercentage?: integer, hasPayoutPercentage?: boolean }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.FiatPaidAccessProduct**: { rootPlaceId?: integer, seller?: FiatPaidAccessService.Roblox.Global.Ids.V1.EntityId, moderationStatus?: Roblox.PaidAccess.FiatPaidAccessService.V1.ModerationStatus, isActive?: boolean, price?: Roblox.PaidAccess.FiatPaidAccessService.V1.LocalizedPrice, productName?: string, createdTime?: string, updatedTime?: string, demoModeEnabled?: boolean, lastDemoModeChangedTime?: string }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.FiatPayoutAccountStatus**: enum Invalid | Requested | Approved | Rejected | NotRequested | Inactive
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.GetConfiguredPricesResponse**: { prices?: Roblox.PaidAccess.FiatPaidAccessService.V1.BasePrice[] }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.GetFiatPayoutAccountStatusResponse**: { accountStatus?: Roblox.PaidAccess.FiatPaidAccessService.V1.FiatPayoutAccountStatus }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.GetProductsBySellerResponse**: { products?: Roblox.PaidAccess.FiatPaidAccessService.V1.FiatPaidAccessProduct[], nextCursor?: string, previousCursor?: string, hasMore?: boolean }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.GetPurchasesByProductResponse**: { purchases?: Roblox.PaidAccess.FiatPaidAccessService.V1.PurchaseDetails[], nextCursor?: string, previousCursor?: string, hasMore?: boolean }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.GetRefundEligibilityResponse**: { status?: Roblox.PaidAccess.FiatPaidAccessService.V1.RefundEligibilityStatus, purchaseTime?: string, eligibilityPeriodInHours?: integer }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.LocalizedPrice**: { countryCode?: string, amount?: Roblox.PaidAccess.FiatPaidAccessService.V1.Money, basePrice?: Roblox.PaidAccess.FiatPaidAccessService.V1.BasePrice, priceInRobux?: integer, localizedFormattedFiatPrice?: string }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.ModerationStatus**: enum Invalid | NotModerated | Pending | Approved | Rejected
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.Money**: { currencyCode?: string, units?: integer, nanos?: integer }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.PurchaseDetails**: { rootPlaceId?: integer, purchaserId?: integer, status?: Roblox.PaidAccess.FiatPaidAccessService.V1.PurchaseStatus, priceSold?: Roblox.PaidAccess.FiatPaidAccessService.V1.BasePrice, netAmount?: Roblox.PaidAccess.FiatPaidAccessService.V1.Money, createdTime?: string, updatedTime?: string }
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.PurchaseStatus**: enum Invalid | PurchaseSuccess | PurchaseFailure | Refunded
+- **Roblox.PaidAccess.FiatPaidAccessService.V1.RefundEligibilityStatus**: enum Invalid | Eligible | Refunded | Expired | NotPurchased | ExceededLimit
+- **Roblox.Payments.Shared.V1.PayoutStatus**: enum PAYOUT_STATUS_INVALID | PAYOUT_STATUS_PENDING | PAYOUT_STATUS_SUCCEEDED | PAYOUT_STATUS_FAILED
+- **Roblox.Payments.Shared.V1.ProductNamespace**: enum PRODUCT_NAMESPACE_INVALID | PRODUCT_NAMESPACE_DEVELOPER_SUBSCRIPTION | PRODUCT_NAMESPACE_CREATOR_MARKETPLACE_ASSET | PRODUCT_NAMESPACE_INDEMNITY_DEPOSIT | PRODUCT_NAMESPACE_ROBUX_PACKAGE | PRODUCT_NAMESPACE_PREMIUM_SUBSCRIPTION | PRODUCT_NAMESPACE_BC | PRODUCT_NAMESPACE_VIRTUAL_GOOD | PRODUCT_NAMESPACE_CARD_VERIFICATION | PRODUCT_NAMESPACE_PAID_ACCESS | PRODUCT_NAMESPACE_CURRENCY_SUBSCRIPTION | PRODUCT_NAMESPACE_ROBLOX_PLUS_SUBSCRIPTION | PRODUCT_NAMESPACE_ROBUX_SUBSCRIPTION
+- **Roblox.Publish.Api.UploadResponse**: { targetId?: integer }
+- **Roblox.Subscriptions.OpenCloud.V2.Subscription**: { path?: string, createTime?: string, updateTime?: string, active?: boolean, willRenew?: boolean, lastBillingTime?: string, nextRenewTime?: string, expireTime?: string, state?: string, expirationDetails?: object, purchasePlatform?: string, paymentProvider?: string, user?: string }
+- **Roblox.TranslationRoles.Api.Assignee**: { id?: integer, name?: string, type?: string }
+- **Roblox.TranslationRoles.Api.GetGameLocalizationRoleAssignmentsForUserResponse**: { games?: Roblox.GameLocalization.Client.GameLocalizationRoles.GameLocalizationRoleAssignment[], previousPageCursor?: string, nextPageCursor?: string }
+- **Roblox.TranslationRoles.Api.UpdateRoleRequest**: { assigneeId?: integer, assigneeType?: string, role?: string, revoke?: boolean }
+- **Roblox.TwoStepVerification.Api.RecoveryCodesStatusResponse**: { activeCount?: integer, created?: string }
+- **Roblox.Web.Responses.Badges.BadgeAwardStatisticsResponse**: { pastDayAwardedCount?: integer, awardedCount?: integer, winRatePercentage?: number }
+- **Roblox.Web.Responses.Badges.BadgeResponseV2**: { id?: integer, name?: string, description?: string, displayName?: string, displayDescription?: string, enabled?: boolean, iconImageId?: integer, displayIconImageId?: integer, awarder?: Roblox.Web.Responses.RelatedEntityTypeResponse_Roblox.Platform.Badges.BadgeAwarderType_, statistics?: Roblox.Web.Responses.Badges.BadgeAwardStatisticsResponse, created?: string, updated?: string }
+- **Roblox.Web.Responses.Groups.GroupResponseV2**: { id?: integer, name?: string, description?: string, owner?: Roblox.Web.Responses.RelatedEntityTypeResponse_Roblox.Web.Responses.Groups.GroupOwnerType_, memberCount?: integer, created?: string, hasVerifiedBadge?: boolean }
+- **Roblox.Web.Responses.Plugins.PluginResponse**: { id?: integer, name?: string, description?: string, commentsEnabled?: boolean, versionId?: integer, created?: string, updated?: string }
+- **Roblox.Web.Responses.RelatedEntityTypeResponse_Roblox.Platform.Badges.BadgeAwarderType_**: { id?: integer, type?: integer, name?: string }
+- **Roblox.Web.Responses.RelatedEntityTypeResponse_Roblox.Users.Client.AssociatedEntityType_**: { id?: integer, type?: integer, name?: string }
+- **Roblox.Web.Responses.RelatedEntityTypeResponse_Roblox.Web.Responses.Groups.GroupOwnerType_**: { id?: integer, type?: string, name?: string }
+- **Roblox.Web.Responses.Users.SkinnyUserResponse**: { id?: integer, name?: string, displayName?: string }
+- **Roblox.Web.WebAPI.ApiEmptyResponseModel**: object
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Api.Develop.Models.GameTemplateModel_**: { data?: Roblox.Api.Develop.Models.GameTemplateModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Api.Develop.Models.GroupModel_**: { data?: Roblox.Api.Develop.Models.GroupModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Api.Develop.Models.UniverseIdPermissionsModel_**: { data?: Roblox.Api.Develop.Models.UniverseIdPermissionsModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Api.Develop.Models.UniverseModel_**: { data?: Roblox.Api.Develop.Models.UniverseModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Api.Develop.Models.UniverseTeamCreateSettingsModel_**: { data?: Roblox.Api.Develop.Models.UniverseTeamCreateSettingsModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Catalog.Api.BundleDetailsModel_**: { data?: Roblox.Catalog.Api.BundleDetailsModel[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Catalog.Api.CatalogSearchDetailedResponseItemV2_**: { data?: Roblox.Catalog.Api.CatalogSearchDetailedResponseItemV2[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Friends.Api.FriendStatusResponse_**: { data?: Roblox.Friends.Api.FriendStatusResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.GetBadgeIconResponse_**: { data?: Roblox.GameInternationalization.Api.GetBadgeIconResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.GetDeveloperProductIconResponse_**: { data?: Roblox.GameInternationalization.Api.GetDeveloperProductIconResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.GetGameIconResponse_**: { data?: Roblox.GameInternationalization.Api.GetGameIconResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.GetGamePassIconResponse_**: { data?: Roblox.GameInternationalization.Api.GetGamePassIconResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.GetGameThumbnailsResponse_**: { data?: Roblox.GameInternationalization.Api.GetGameThumbnailsResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.LanguageOrLocale_**: { data?: Roblox.GameInternationalization.Api.LanguageOrLocale[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.LanguageOrLocaleSettings_**: { data?: Roblox.GameInternationalization.Api.LanguageOrLocaleSettings[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.LanguageWithLocales_**: { data?: Roblox.GameInternationalization.Api.LanguageWithLocales[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.NameDescription_**: { data?: Roblox.GameInternationalization.Api.NameDescription[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.GameInternationalization.Api.UniverseDisplayInfoAutomaticTranslationSettings_**: { data?: Roblox.GameInternationalization.Api.UniverseDisplayInfoAutomaticTranslationSettings[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Groups.Api.GroupDetailResponse_**: { data?: Roblox.Groups.Api.GroupDetailResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Groups.Api.GroupRoleDetailResponse_**: { data?: Roblox.Groups.Api.GroupRoleDetailResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Locale.Api.SupportedLocaleLocus_**: { data?: Roblox.Locale.Api.SupportedLocaleLocus[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.TranslationRoles.Api.Assignee_**: { data?: Roblox.TranslationRoles.Api.Assignee[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Web.Responses.Groups.GroupResponseV2_**: { data?: Roblox.Web.Responses.Groups.GroupResponseV2[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Web.Responses.Plugins.PluginResponse_**: { data?: Roblox.Web.Responses.Plugins.PluginResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_Roblox.Web.Responses.Users.SkinnyUserResponse_**: { data?: Roblox.Web.Responses.Users.SkinnyUserResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiArrayResponse_System.String_**: { data?: string[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Api.Develop.Models.IPlaceModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Api.Develop.Models.IPlaceModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Badges.Api.BadgeResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Badges.Api.BadgeResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Badges.Api.GetBadgesByUserResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Badges.Api.GetBadgesByUserResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Catalog.Api.BundleDetailsModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Catalog.Api.BundleDetailsModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Catalog.Api.CatalogSearchDetailedResponseItem_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Catalog.Api.CatalogSearchDetailedResponseItem[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Catalog.Api.OwnedBundleModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Catalog.Api.OwnedBundleModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Friends.Api.FriendRequestResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Friends.Api.FriendRequestResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Groups.Api.AnnouncementResponseModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Groups.Api.AnnouncementResponseModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Groups.Api.Models.Response.ResolvedPermissionsForEntityPageItemResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Groups.Api.Models.Response.ResolvedPermissionsForEntityPageItemResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.Models.CollectibleUserAssetModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.Models.CollectibleUserAssetModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.Models.IItemModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.Models.IItemModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.Models.InventoryItemModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.Models.InventoryItemModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.Models.PlaceModel_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.Models.PlaceModel[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.V2.AssetOwnerResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.V2.AssetOwnerResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.V2.CollectibleItemOwnerResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.V2.CollectibleItemOwnerResponse[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.Inventory.Api.V2.UserAssetItemModelV2_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.Inventory.Api.V2.UserAssetItemModelV2[] }
+- **Roblox.Web.WebAPI.Models.ApiPageResponse_Roblox.ItemConfiguration.Api.AssetCreationsResponse_**: { previousPageCursor?: string, nextPageCursor?: string, data?: Roblox.ItemConfiguration.Api.AssetCreationsResponse[] }
+- **Roblox_Opencloud_Scopeconfiguration_V2_Operation**: { name?: string, translationKey?: string }
+- **Roblox_Opencloud_Scopeconfiguration_V2_Product**: { name?: string, translationKey?: string }
+- **Roblox_Opencloud_Scopeconfiguration_V2_Scope**: { scopeType?: string, operation?: string, targetType?: string, translationKey?: string, riskLevel?: object, groupAllowed?: boolean, firstPartyOauthOnly?: boolean, description?: string, displaySection?: string }
+- **Roblox_Opencloud_Scopeconfiguration_V2_ScopeType**: { name?: string, translationKey?: string, product?: string }
+- **Roblox_Opencloud_Scopeconfiguration_V2_TargetPart**: { name?: string, type?: object, constraints?: string[], translationKey?: string }
+- **Roblox_Opencloud_Scopeconfiguration_V2_TargetType**: { name?: string, requiredParts?: string[], optionalParts?: string[], translationKey?: string }
+- **RollbackAssetVersionRequest**: { assetVersion: string }
+- **Schedule**: { durationInDays: integer, endTime?: string, startTime: string }
+- **ScheduledConfigResponse**: { configKey?: string, eventStartValue?: object, eventEndValue?: object }
+- **ScheduledNotificationResource**: { path?: string, id?: string, user?: string, universe?: string, payload?: object, scheduleTime?: string, state?: string }
+- **ScheduleExperimentResponse**: { operation?: object }
+- **Scope**: { type: ScopeType, scopeId: string }
+- **ScopeType**: enum Universe
+- **SearchAudioTypeModel**: enum Music | SoundEffect | Unknown
+- **SearchCreatorStoreAssetsRequest**: { searchCategoryType?: object, query?: string, image?: string, userId?: integer, groupId?: integer, pageToken?: string, pageNumber?: integer, maxPageSize?: integer, sortDirection?: object, sortCategory?: object, includeOnlyVerifiedCreators?: boolean, minPriceCents?: integer, maxPriceCents?: integer, facets?: string[], tags?: string[], categoryPath?: string, swimlane?: string, searchView?: object, audioSearchFilters?: object, modelSearchFilters?: object }
+- **SearchCreatorStoreAssetsResponse**: { nextPageToken?: string, queryFacets?: object, creatorStoreAssets: CreatorStoreAsset[], totalResults: integer, queryCorrection?: object, filteredKeyword?: string }
+- **Secret**: { id?: string, secret?: string, key_id?: string, domain?: string, create_time?: string, update_time?: string }
+- **SecretPaginatedList**: { secrets?: Secret[], nextPageCursor?: string, previousPageCursor?: string }
+- **ServerCategoricalSignalConfiguration**: { serverAttribute?: MatchmakingAttributeReference, comparisonType?: MatchmakingCategoricalAttributeComparisonType, playerAttribute?: MatchmakingAttributeReference, constantValue?: string }
+- **ServerNumericalSignalConfiguration**: { serverAttribute?: MatchmakingAttributeReference, comparisonType?: MatchmakingNumericalAttributeComparisonType, maxRelevantDifference?: number, constantValue?: number, playerAttribute?: MatchmakingAttributeReference }
+- **ServiceConfiguration**: { serviceId: string, monthlyBudget?: object, resourceConfigurations: ResourceConfiguration[], budgetLevel: object }
+- **ServiceUsage**: { serviceId: string, subtotalAmount: object, resourceUsages: ResourceUsage[] }
+- **SetMatchmakingScoringConfigurationResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **SetPackageVersionNoteResponse**: object
+- **SetPlaceMatchmakingScoringConfigurationRequest**: { placeId?: integer, scoringConfigurationId?: string }
+- **SetServiceEfficiencyPaymentMethodResponse**: object
+- **ShopItem**: { item: ItemIdentifier, name: string, isVisibleInShop: boolean, externalEligibility: ExternalEligibility, category: ShopsApi.Category, imageAssetId: integer }
+- **ShopOverview**: { shopId: integer, entryPoints: EntryPoint[], notificationSettings: NotificationSetting[] }
+- **ShopsApi.Category**: { id: string, name: string }
+- **ShopsApi.ProductType**: enum DeveloperProduct | GamePass
+- **ShopViewType**: enum Base | Full
+- **ShutdownGameInstancesRequest**: { placeId?: integer, privateServerId?: integer, gameId?: string }
+- **ShutdownGameInstancesResponse**: { placeId?: integer, privateServerId?: integer, gameId?: string }
+- **SnapshotDataStoresRequest**: object
+- **SnapshotDataStoresResponse**: { newSnapshotTaken?: boolean, latestSnapshotTime?: string }
+- **SnoozeInsightResponse**: { endUtcTime?: string }
+- **SocialLink**: { title?: string, uri?: string }
+- **SocialLinkModel**: { linkType?: object, url?: string, title?: string }
+- **SortOrder**: enum Desc | Asc
+- **SoundEffect**: { category?: string, subcategory?: string }
+- **StartExperimentResponse**: { operation?: object }
+- **State**: enum Unspecified | Active | Archived
+- **Status**: { code?: integer, message?: string, details?: Any[] }
+- **StructuredStackFrame**: { line: integer, function?: string, scriptPath?: string, scriptUniqueId?: string, isDynamic?: boolean }
+- **SubjectType**: enum Invalid | User | Group | GroupRoleset | All | Universe | CommunicationPlatformMessage | IpPlatform
+- **SubmitManualPaymentResponse**: object
+- **SubscribeResponse**: { ttl_minutes?: integer }
+- **SuccessResponse**: { success: boolean }
+- **Targeting**: { ageGroups?: string[], audienceType?: string, countries?: string[], devices?: string[], regions?: string[] }
+- **TargetingDimensions**: { ageGroups?: string[], countries?: string[], devices?: string[], regions?: string[] }
+- **TargetType**: enum 0 | 1 | 2 | 3 | 4 | 5
+- **TaskLogEntry**: { messageTimestampMs: string, severity: integer, message: string, stackTrace?: string, messageTemplate?: string, context?: string }
+- **TextToSpeechService.Operation**: { path?: string, metadata?: object, done?: boolean, error?: object, response?: object }
+- **ThumbnailPersonalizedConfig**: { id: string, personalizedConfigStatus: object, createdUtc: string, thumbnails: PersonalizedThumbnail[], lastServedUtc?: string }
+- **ThumbnailResponse**: { mediaId?: integer, rank?: integer }
+- **ThumbnailSignalsResponse**: { assetResults?: object }
+- **TranslateTextRequest**: { text: string, sourceLanguageCode?: string, targetLanguageCodes?: string[] }
+- **TranslateTextResponse**: { sourceLanguageCode?: string, translations?: object }
+- **UnassignRoleGroupMembershipRequest**: { role: string }
+- **UndeleteDataStoreRequest**: object
+- **Universe**: { universeId: integer, universeName: string, rootPlaceId: integer }
+- **UniverseQualityStatusResponse**: { universeId?: integer, isContentQualityCompliant?: boolean }
+- **UniverseRegexHttpResponse**: { id?: integer, universeId?: integer, regexStatus?: object, pattern?: string, output?: string, order?: integer, regexOperation?: object, createdTime?: string, updatedTime?: string, matchedCount?: integer, sampleMessage?: string }
+- **UniverseRegexMutationHttpResponse**: { order?: integer }
+- **UniverseSessionMetadataService.Place**: { placeId?: string, placeName?: string, versions?: integer[] }
+- **UniverseTransactionStatusResponse**: { hasDeposit: boolean, createdTime?: object, status?: object }
+- **UpdateAccountResponse**: { account: object }
+- **UpdateAffiliateLinkResponse**: { affiliateLink: object }
+- **UpdateBetaFeatureRequest**: { FeatureName: string, Date?: string, Enabled?: boolean, Carryover?: boolean, Optout?: integer }
+- **UpdateCampaignAdRequest**: { status: string }
+- **UpdateCampaignRequest**: { autoReloadAdCreditEnabled?: boolean, budget?: object, creativeAssetIds?: string[], name?: string, schedule?: object, status?: string, targeting?: object, video?: object }
+- **UpdateCreativeRequest**: { isArchived?: boolean, universeId?: string }
+- **UpdateCreatorNotificationSettingsResponse**: object
+- **UpdateCustomMatchmakingSignalRequest**: { scoringConfigurationId?: string, signalConfiguration?: CustomSignalConfiguration }
+- **UpdateCustomMatchmakingSignalResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **UpdateDashboardMetadataResponse**: { metadata?: object }
+- **UpdateDeveloperSubscriptionProductResponse**: { success?: boolean, failureReason?: object }
+- **UpdateEntryRequest**: { value: integer }
+- **UpdateExperimentResponse**: { operation?: object }
+- **UpdateGroupInvitationRequestModel**: { status: GroupInvitationStatus }
+- **UpdateMatchmakingPlayerAttributeDefinitionRequest**: { attributeId?: string, defaultValue?: MatchmakingAttributeValue, attributeValueLocation?: MatchmakingAttributeValueLocation }
+- **UpdateMatchmakingPlayerAttributeDefinitionResponse**: { playerAttributeDefinition: MatchmakingPlayerAttributeDefinition }
+- **UpdateMatchmakingScoringConfigurationRequest**: { scoringConfigurationId?: string, name?: string, matchmakingSignalWeights?: { Invalid?: number, Occupancy?: number, Age?: number, Language?: number, Latency?: number, PreferredPlayers?: number, VoiceChat?: number, DeviceType?: number, PlayHistory?: number, TextChat?: number }, customSignalWeights?: object }
+- **UpdateMatchmakingScoringConfigurationResponse**: { scoringConfiguration: MatchmakingScoringConfiguration }
+- **UpdateMatchmakingServerAttributeDefinitionRequest**: { attributeId?: string, defaultValue?: MatchmakingServerAttributeDefaultValue }
+- **UpdateMatchmakingServerAttributeDefinitionResponse**: { playerAttributeDefinition: MatchmakingServerAttributeDefinition }
+- **UpdatePlaceVersionNotesResponse**: { placeVersion?: object }
+- **UploadMaterialAsyncResponse**: { operationId?: string, error?: object }
+- **UploadThumbnailsResponse**: { fileToOperationIdDict: object }
+- **UploadThumbnailsStatusResponse**: { uploadStatus: object, uploadThumbnailStatusDict: object }
+- **UpsertCreatorAccountInfoResponse**: object
+- **UpsertCreatorContactResponse**: object
+- **UpsertPresetDraftResponse**: { presetValidationErrors?: PresetValidationError[], status?: string }
+- **User**: { path?: string, createTime?: string, id?: string, name?: string, displayName?: string, about?: string, locale?: string, premium?: boolean, idVerified?: boolean, socialNetworkProfiles?: object }
+- **UserNotification**: { path?: string, id?: string, source?: object, payload?: object }
+- **UserNotificationOptInResponse**: { isOptedIn?: boolean }
+- **V1Beta1.CountryInfo**: { countryCode?: string, countryName?: string }
+- **V1Beta1.GetAgeRecommendationResponse**: { ageRecommendationDetails?: object, contentLanguage?: string, headerDisplayName?: string, headerDisplayNameShort?: string }
+- **V1Beta1.GetAgeRecommendationsRequest**: { universeId?: integer }
+- **V1Beta1.GetAllCountriesResponse**: { countries?: V1Beta1.CountryInfo[] }
+- **V1Beta1.GetCreatorControlsAgeRestrictionResponse**: { ageRestriction?: object }
+- **V1Beta1.GetCreatorControlsGeoRestrictionResponse**: { geoRestriction?: object }
+- **V1Beta1.SaveCreatorControlsAgeRestrictionResponse**: object
+- **V1Beta1.SaveCreatorControlsGeoRestrictionResponse**: object
+- **V2Beta1.ExperienceDescriptorDimensionUsage**: { dimensionName?: string, dimensionValue?: string }
+- **V2Beta1.ExperienceDescriptorUsage**: { name?: string, followsComplianceApiNull?: boolean, followsComplianceApiValue?: boolean, experienceDescriptor?: object, experienceDescriptorDimensionUsages?: V2Beta1.ExperienceDescriptorDimensionUsage[], contains?: boolean, ageRange?: object, descriptorDisplayName?: string, ageRangeDisplayName?: string }
+- **V2Beta1.GetDetailedGuidelinesResponse**: { ageRecommendationDetails?: object, restrictedCountries?: V2Beta1.RestrictedCountry[], contentLanguage?: string, moderation?: object, creatorOverrides?: object, submitBy?: string, robloxProducts?: V2Beta1.RobloxProduct[], isSequesteredForMaturityQuestionnaireViolations?: boolean }
+- **V2Beta1.RestrictedCountry**: { countryCode?: string, experienceDescriptorUsages?: V2Beta1.ExperienceDescriptorUsage[], countryDisplayName?: string }
+- **V2Beta1.RobloxProduct**: { productId?: string, certId?: string, relevantDescriptors?: string[], iarcProduct?: object }
+- **ValidateCampaignResponse**: { errors: PublicError[], resolvedBillingAccountId?: string, valid: boolean, warnings: Reason[] }
+- **ValidateDashboardDocumentResponse**: { isValid?: boolean, validationIssues?: CustomDashboardValidationIssue[] }
+- **WebhookConfigurationResponse**: { webhookConfiguration: object, webhookConfigurationId: string }
