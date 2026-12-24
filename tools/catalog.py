@@ -25,6 +25,7 @@ CATEGORIES = {
     "ui": ("Interface", "Menus, layout, styling, motion and in-world UI"),
     "input": ("Input and camera", "Keyboard, touch, gamepad, camera and VR"),
     "audio-visual": ("Audio and visuals", "Sound, effects and cutscenes"),
+    "art": ("Art and style", "Art direction, dioramas, landmarks, props, creatures, weapons, showcase UI and cinematic effects"),
     "systems": ("Game systems", "Combat, inventory, quests, pets, trading, shops and more"),
     "genres": ("Genres", "Full recipes for obbies, tycoons, simulators, horror and more"),
     "monetization": ("Monetization", "Passes, products, subscriptions, ads, pricing and payouts"),

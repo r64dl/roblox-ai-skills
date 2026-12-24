@@ -108,7 +108,7 @@ Humanoids are heavy. Past roughly 50 to 100, use simple anchored models driven b
 
 ## Related skills
 
-`roblox-npc-pathfinding`, `roblox-oop-patterns`, `roblox-melee-combat`, `roblox-performance`
+`roblox-npc-pathfinding`, `roblox-oop-patterns`, `roblox-melee-combat`, `roblox-performance`, `roblox-creature-design`
 
 ## Official docs
 

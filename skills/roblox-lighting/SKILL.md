@@ -63,7 +63,7 @@ Test at graphics quality 1 and at 10. Gameplay must stay readable when effects t
 
 ## Related skills
 
-`roblox-weather-daynight`, `roblox-vfx`, `roblox-performance`
+`roblox-weather-daynight`, `roblox-vfx`, `roblox-performance`, `roblox-stylized-landscapes`
 
 ## Official docs
 

@@ -73,7 +73,7 @@ print(kick)
 
 ## Related skills
 
-`roblox-guns-hitscan`, `roblox-procedural-animation`, `roblox-camera`
+`roblox-guns-hitscan`, `roblox-procedural-animation`, `roblox-camera`, `roblox-hero-weapons`
 
 ## Official docs
 

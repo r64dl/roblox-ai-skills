@@ -73,7 +73,7 @@ Search every inserted model for scripts first. Delete any you do not understand.
 
 ## Related skills
 
-`roblox-level-design`, `roblox-lighting`, `roblox-assets-packages`, `roblox-performance`
+`roblox-level-design`, `roblox-lighting`, `roblox-assets-packages`, `roblox-performance`, `roblox-art-direction`, `roblox-low-poly-dioramas`
 
 ## Official docs
 

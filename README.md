@@ -61,6 +61,8 @@ Ask for what you want in plain words. The right skills load on their own.
 - "My players lose their data when they leave. Find out why."
 - "Check my remotes for exploits."
 - "Add a daily reward with a seven-day streak."
+- "Build a low-poly floating island that looks professional."
+- "Make a portal effect that looks epic and still runs on phones."
 
 New to Roblox? Ask your assistant to start with `roblox-start-here`.
 
@@ -69,7 +71,7 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 ## Skills
 
 <!-- catalogue:start -->
-**125 skills** in 16 categories.
+**135 skills** in 17 categories.
 
 <details>
 <summary><b>Foundations</b> (12): Luau, project structure, events, client and server basics, engine API lookup</summary>
@@ -201,6 +203,24 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 | --- | --- |
 | [`roblox-audio`](skills/roblox-audio/SKILL.md) | Add music, sound effects, 3D audio, mixing, ducking and the modular audio objects. Use for soundtracks, footsteps, ambience, voice effects or sounds that are too loud or do not play. |
 | [`roblox-vfx`](skills/roblox-vfx/SKILL.md) | Create particle effects, beams, trails, explosions, impacts and magic with good timing and performance. Use for ability effects, hit feedback, auras or environmental effects. |
+
+</details>
+
+<details>
+<summary><b>Art and style</b> (10): Art direction, dioramas, landmarks, props, creatures, weapons, showcase UI and cinematic effects</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-art-direction`](skills/roblox-art-direction/SKILL.md) | Turn reference images or a vague idea into a clear style brief, then judge the result against it. Use when someone shares a picture and says make it like this, or when a build looks generic. |
+| [`roblox-cinematic-vfx`](skills/roblox-cinematic-vfx/SKILL.md) | Build large set-piece effects such as portals, rifts, black holes and boss summons with layered beams, particles, debris, light and grading. Use when effects should look epic or cinematic. |
+| [`roblox-creature-design`](skills/roblox-creature-design/SKILL.md) | Design monsters and creatures with strong silhouettes, unsettling proportions, readable materials and rig-ready anatomy. Use for horror enemies, bosses, pets or any non-human character. |
+| [`roblox-energy-weapons`](skills/roblox-energy-weapons/SKILL.md) | Build laser cannons, charge beams and evolving energy weapons with charge-up, firing, impact and cooldown effects. Use for ray guns, boss beams, ultimates and weapons that upgrade through stages. |
+| [`roblox-hero-landmarks`](skills/roblox-hero-landmarks/SKILL.md) | Design one memorable centerpiece, such as a giant themed tree, statue, gate or spawn monument, that players recognize at once. Use for lobbies, boss arenas, hubs and thumbnails. |
+| [`roblox-hero-weapons`](skills/roblox-hero-weapons/SKILL.md) | Design fantasy and sci-fi weapons with a themed silhouette, clean trims, glowing focal points and matching materials. Use for guns, swords, staffs, legendary skins and shop or crate items. |
+| [`roblox-low-poly-dioramas`](skills/roblox-low-poly-dioramas/SKILL.md) | Build faceted low-poly islands, villages and dioramas with clean color, story props and believable structure. Use for floating islands, lobbies, simulator maps and cozy or fantasy scenes. |
+| [`roblox-prop-kits`](skills/roblox-prop-kits/SKILL.md) | Plan and build a consistent set of props with variants, wear, decals and lighting, for places such as a hospital, lab, office or bunker. Use for horror maps, set dressing, asset packs and modular kits. |
+| [`roblox-showcase-ui`](skills/roblox-showcase-ui/SKILL.md) | Build premium character, unit or skin selection screens with a 3D stage, a card grid, rarity, upgrade tiers and one clear buy button. Use for shops, rosters, lockers and gacha collections. |
+| [`roblox-stylized-landscapes`](skills/roblox-stylized-landscapes/SKILL.md) | Create vivid dreamlike outdoor scenes with bold skies, colored grass fields, giant trees and glowing accents. Use for fantasy worlds, hangouts, showcase maps and thumbnails. |
 
 </details>
 

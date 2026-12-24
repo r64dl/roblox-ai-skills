@@ -64,7 +64,7 @@ Overlapping large transparent particles are the expensive part, especially on ph
 
 ## Related skills
 
-`roblox-abilities`, `roblox-audio`, `roblox-performance`, `roblox-lighting`
+`roblox-abilities`, `roblox-audio`, `roblox-performance`, `roblox-lighting`, `roblox-cinematic-vfx`, `roblox-energy-weapons`
 
 ## Official docs
 

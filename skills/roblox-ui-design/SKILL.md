@@ -46,7 +46,7 @@ Show only what the player needs in the next 10 seconds: health, currency, object
 
 ## Related skills
 
-`roblox-ui-layout`, `roblox-ui-styling`, `roblox-ui-animation`, `roblox-accessibility`
+`roblox-ui-layout`, `roblox-ui-styling`, `roblox-ui-animation`, `roblox-accessibility`, `roblox-showcase-ui`
 
 ## Official docs
 

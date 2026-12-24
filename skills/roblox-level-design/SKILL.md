@@ -46,7 +46,7 @@ Default walk speed is 16 studs per second, so 160 studs is a 10-second walk. Kee
 
 ## Related skills
 
-`roblox-building`, `roblox-game-design`, `roblox-lighting`
+`roblox-building`, `roblox-game-design`, `roblox-lighting`, `roblox-hero-landmarks`, `roblox-art-direction`
 
 ## Official docs
 

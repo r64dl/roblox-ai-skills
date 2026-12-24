@@ -65,7 +65,7 @@ Available, cannot afford (show how much is missing), owned, equipped, locked (sh
 
 ## Related skills
 
-`roblox-inventory`, `roblox-developer-products`, `roblox-ui-design`, `roblox-economy-balance`
+`roblox-inventory`, `roblox-developer-products`, `roblox-ui-design`, `roblox-economy-balance`, `roblox-showcase-ui`
 
 ## Official docs
 

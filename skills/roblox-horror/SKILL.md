@@ -62,7 +62,7 @@ Answer the content questionnaire honestly about fear, blood and violence. It dec
 
 ## Related skills
 
-`roblox-lighting`, `roblox-audio`, `roblox-enemy-ai`, `roblox-content-policy`
+`roblox-lighting`, `roblox-audio`, `roblox-enemy-ai`, `roblox-content-policy`, `roblox-prop-kits`, `roblox-creature-design`
 
 ## Official docs
 

@@ -52,7 +52,7 @@ Preload only what appears in the first seconds: menu images, the main sounds, fi
 
 ## Related skills
 
-`roblox-building`, `roblox-materials-textures`, `roblox-blender-pipeline`
+`roblox-building`, `roblox-materials-textures`, `roblox-blender-pipeline`, `roblox-prop-kits`
 
 ## Official docs
 
