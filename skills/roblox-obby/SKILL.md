@@ -74,6 +74,10 @@ Wait for saved data before the first spawn, or players start at stage 0.
 
 Stage counter and percent on the HUD, a badge every 10 to 25 stages, a skip-stage product offered after repeated deaths, a rebirth with cosmetics, daily or weekly courses, and time trials with ghosts.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-classic-obby`, `roblox-tower-obby`, `roblox-difficulty-chart-obby`, `roblox-teamwork-obby`, `roblox-troll-tower`, `roblox-escape-obby`, `roblox-parkour`, `roblox-auto-runner`.
+
 ## Related skills
 
 `roblox-attributes-tags`, `roblox-player-data`, `roblox-level-design`, `roblox-developer-products`

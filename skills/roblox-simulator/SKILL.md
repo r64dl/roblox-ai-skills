@@ -66,6 +66,10 @@ Spawn as data on the server, and draw them on the client. On collect, the server
 
 A new zone or pet set every 1 to 2 weeks, limited events, trading, leaderboards, index completion rewards, and a goal always just out of reach.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-speed-incremental`, `roblox-pet-collecting`, `roblox-garden-growing`, `roblox-mining-digging`, `roblox-strength-training`, `roblox-rng-rolling`, `roblox-idle-clicker`, `roblox-fishing`.
+
 ## Related skills
 
 `roblox-pets`, `roblox-economy-balance`, `roblox-loot-tables`, `roblox-paid-random-items`

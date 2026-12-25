@@ -45,6 +45,10 @@ Managed Pricing adjusts prices to the player's region, down to 30% of the base p
 
 Fake discounts, fake timers, prices hidden behind several currencies, pressuring children, or making the free game miserable on purpose. Refunds and bad ratings cost more than they earn.
 
+## Real prices
+
+`roblox-genre-benchmarks` has the lower, middle and upper prices of thousands of game passes, by genre and by kind of pass.
+
 ## Related skills
 
 `roblox-shop`, `roblox-economy-balance`, `roblox-configs-experiments`, `roblox-game-passes`

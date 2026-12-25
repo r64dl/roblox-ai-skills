@@ -27,11 +27,24 @@ CATEGORIES = {
     "audio-visual": ("Audio and visuals", "Sound, effects and cutscenes"),
     "art": ("Art and style", "Art direction, dioramas, landmarks, props, creatures, weapons, showcase UI and cinematic effects"),
     "systems": ("Game systems", "Combat, inventory, quests, pets, trading, shops and more"),
-    "genres": ("Genres", "Full recipes for obbies, tycoons, simulators, horror and more"),
+    "genres": ("Genre guides", "General guides to obbies, tycoons, simulators, tower defense, racing and horror"),
+    "games-action": ("Action games", "Battlegrounds, duels, swords, crime, superheroes, mechs, pirates and ninjas"),
+    "games-media-social": ("Music, media and social games", "Rhythm, bands, dance, events, showcases, hangouts, trading and avatar catalogs"),
+    "games-obby": ("Obby and movement games", "Classic, tower, troll, teamwork and escape obbies, runners, rides and parkour"),
+    "games-party": ("Party and table games", "Minigames, elimination shows, hide and seek, drawing, quizzes, words, chess and cards"),
+    "games-puzzle-story": ("Puzzle, story and adventure games", "Escape rooms, merging, cleaning, scavenger hunts, chapter stories, jobs and road trips"),
+    "games-rpg": ("RPG and creature games", "Action, turn-based and dungeon RPGs, taming, civilizations, animals, dragons and horses"),
+    "games-roleplay": ("Roleplay and life games", "Towns, schools, emergency services, pets, fashion, makeup, food and careers"),
+    "games-shooter": ("Shooter and vehicle combat games", "Arena, sniper, tactical and zombie shooters, battle royale, heists, tanks and ships"),
+    "games-simulator": ("Simulator and collecting games", "Fishing, gardens, pets, mining, clickers, rarity rolls, stealing and training"),
+    "games-building-vehicles": ("Tycoon, building and vehicle games", "Shops, parks, factories, block building, physics, crashes, driving, flight and trains"),
+    "games-sports": ("Racing and sports games", "Circuit racing, drift, soccer, basketball, volleyball, golf, skating and more"),
+    "games-strategy": ("Strategy games", "Map conquest, base building, unit tower defense and attacking lanes"),
+    "games-survival": ("Survival and horror games", "Anomalies, killers, social deduction, disasters, backrooms, islands and ape movement"),
     "monetization": ("Monetization", "Passes, products, subscriptions, ads, pricing and payouts"),
     "marketing": ("Marketing", "Plans, store pages, short videos, ads, creators, launches, communities and measurement"),
     "publishing": ("Publishing", "Release, updates, analytics, badges, translation and policy"),
-    "design": ("Game design", "Core loops, onboarding, economy and accessibility"),
+    "design": ("Game design", "Choosing a game type, genre benchmarks, finding similar games, core loops and onboarding"),
     "performance": ("Performance", "Frame rate, memory and network"),
     "tools": ("Tools", "Studio, plugins, Rojo, Blender, Open Cloud, testing and teamwork"),
 }
@@ -60,7 +73,7 @@ def read_skill(folder, errors):
         errors.append(f"{folder.name}: body is over 500 lines, move detail to references/")
     if len(re.findall(r"^```", body, flags=re.M)) % 2:
         errors.append(f"{folder.name}: a code block is not closed")
-    for other in set(re.findall(r"`(roblox-[a-z-]+)`", body)):
+    for other in set(re.findall(r"`(roblox-[a-z0-9-]+)`", body)):
         if not (SKILLS / other).is_dir():
             errors.append(f"{folder.name}: mentions {other}, which does not exist")
     return {"name": name, "description": description, "category": category}

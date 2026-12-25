@@ -38,7 +38,8 @@ Use this as the entry point, then load only the skills the task needs.
 | Swords, guns or spells | `roblox-melee-combat`, `roblox-guns-hitscan`, `roblox-projectiles`, `roblox-abilities` |
 | Enemies or NPCs | `roblox-npc-pathfinding`, `roblox-enemy-ai` |
 | To sell something | `roblox-developer-products`, `roblox-game-passes`, `roblox-subscriptions` |
-| A full genre | `roblox-obby`, `roblox-tycoon`, `roblox-simulator`, `roblox-tower-defense`, `roblox-round-system`, `roblox-horror`, `roblox-racing` |
+| A whole game, or help with an idea | `roblox-game-types`, which leads to a skill for each of 136 types of game |
+| Similar games, prices or genre numbers | `roblox-game-finder`, `roblox-genre-benchmarks` |
 | Less lag | `roblox-performance`, `roblox-memory-leaks`, `roblox-streaming` |
 | More players | `roblox-game-design`, `roblox-onboarding`, `roblox-analytics`, `roblox-discovery` |
 | To ship | `roblox-publishing`, `roblox-content-policy`, `roblox-testing` |

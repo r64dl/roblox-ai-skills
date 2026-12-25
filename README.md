@@ -1,6 +1,6 @@
 # Roblox AI Skills
 
-A free vault of skills that teach AI assistants how to make Roblox games: scripting, building, UI, combat, saving data, monetization, marketing and everything between.
+A free vault of skills that teach AI assistants how to make Roblox games: scripting, building, UI, combat, saving data, monetization, marketing and everything between. It also has a skill for each of 136 types of game, from obbies to orchestras, with links to real games to study.
 
 A skill is a folder with a `SKILL.md` file. Your assistant reads the short description of each one, and opens the full instructions only when your task needs them. They work with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other tools that support [Agent Skills](https://agentskills.io).
 
@@ -33,7 +33,7 @@ Or install single categories, such as `roblox-systems`, `roblox-ui` or `roblox-m
 git clone https://github.com/r64dl/roblox-ai-skills
 cd roblox-ai-skills
 ./install.sh claude            # or: codex, cursor, gemini, copilot
-./install.sh claude systems ui # only these categories
+./install.sh claude foundations systems ui games-survival # only these categories
 ```
 
 ### By hand, on any computer
@@ -51,7 +51,7 @@ cd roblox-ai-skills
 
 ### Roblox Studio Assistant
 
-In Studio, open **Assistant > ... > Assistant Settings > Skills > Add**, then paste in the name, description and text of any `SKILL.md`. Studio skills are a single file, so `roblox-engine-api` and `roblox-open-cloud-api`, which need their reference files, do not fit there.
+In Studio, open **Assistant > ... > Assistant Settings > Skills > Add**, then paste in the name, description and text of any `SKILL.md`. Studio skills are a single file, so skills that need their reference files, such as `roblox-engine-api`, `roblox-open-cloud-api` and `roblox-game-finder`, do not fit there.
 
 ## Use
 
@@ -61,18 +61,20 @@ Ask for what you want in plain words. The right skills load on their own.
 - "My players lose their data when they leave. Find out why."
 - "Check my remotes for exploits."
 - "Add a daily reward with a seven-day streak."
+- "I want to make a fishing game. What do I build first?"
+- "Find five Roblox games like my idea, and tell me what they charge for passes."
 - "Build a low-poly floating island that looks professional."
 - "Make a portal effect that looks epic and still runs on phones."
 - "Plan my launch and write ten short video ideas for my game."
 
 New to Roblox? Ask your assistant to start with `roblox-start-here`.
 
-**Tip:** every installed description takes a little of your assistant's attention. If you only make one kind of game, install the categories you need rather than all of them.
+**Tip:** every installed description takes a little of your assistant's attention, and there are many now. The best setup for most people is the shared categories (`foundations`, `data`, `security`, `systems`, `ui`, `world`, `design`) plus the `games-` category for the game you are making.
 
 ## Skills
 
 <!-- catalogue:start -->
-**147 skills** in 18 categories.
+**286 skills** in 31 categories.
 
 <details>
 <summary><b>Foundations</b> (12): Luau, project structure, events, client and server basics, engine API lookup</summary>
@@ -256,7 +258,7 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 </details>
 
 <details>
-<summary><b>Genres</b> (6): Full recipes for obbies, tycoons, simulators, horror and more</summary>
+<summary><b>Genre guides</b> (6): General guides to obbies, tycoons, simulators, tower defense, racing and horror</summary>
 
 | Skill | What it does |
 | --- | --- |
@@ -266,6 +268,246 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 | [`roblox-simulator`](skills/roblox-simulator/SKILL.md) | Build clicker, pet and incremental simulators with exponential growth, zones, rebirths and big-number formatting. Use for simulators, incremental or idle games. |
 | [`roblox-tower-defense`](skills/roblox-tower-defense/SKILL.md) | Build tower defense with paths, waves, targeting, upgrades and hundreds of enemies without lag. Use for tower defense or lane defense games. |
 | [`roblox-tycoon`](skills/roblox-tycoon/SKILL.md) | Build tycoons with plots, buy buttons, droppers, income, rebirths and saved progress. Use for factory, base-building or business games. |
+
+</details>
+
+<details>
+<summary><b>Action games</b> (11): Battlegrounds, duels, swords, crime, superheroes, mechs, pirates and ninjas</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-ability-crafting`](skills/roblox-ability-crafting/SKILL.md) | Build a game where players combine elements or forces into their own attacks, discover recipes, fill an ability book and test builds in an arena. Use for element fusion fighting, ability crafting and discover-by-mixing games. |
+| [`roblox-ball-deflect`](skills/roblox-ball-deflect/SKILL.md) | Build a deflect-the-ball arena where a homing ball picks a target, speeds up after every parry and knocks out whoever misses. Use for parry ball elimination games, timing duels and catch or dodge arenas. |
+| [`roblox-battlegrounds`](skills/roblox-battlegrounds/SKILL.md) | Build a battlegrounds arena fighter with light combos, blocking, stun, ragdoll escapes, an ultimate meter and original characters. Use for free-for-all arenas where every player picks a move set and fights anyone nearby. |
+| [`roblox-bed-defense`](skills/roblox-bed-defense/SKILL.md) | Build a team bed or base defense game with island generators, block bridging, layered defenses, a respawn that ends when the base falls, and match shops. Use for bed battles, sky island fights, egg or core defense PvP. |
+| [`roblox-fighting-1v1`](skills/roblox-fighting-1v1/SKILL.md) | Build a one against one fighting or boxing game with jabs, heavies, feints, guard, stamina, counters and short ranked rounds. Use for boxing rings, martial arts duels, arm's length brawls and best of three matches. |
+| [`roblox-mech-kaiju`](skills/roblox-mech-kaiju/SKILL.md) | Build a giant battle game with piloted mechs, titans or monsters, breakable armor parts, heat management, weighty movement and collapsing scenery. Use for mech arenas, mech against kaiju and giant hunting games. |
+| [`roblox-ninja`](skills/roblox-ninja/SKILL.md) | Build a ninja game with hand sign technique casting, a chakra-like focus meter, substitution dodges, stealth, clan styles and missions, using original characters and lore. Use for ninja arenas, open world ninja RPGs and technique fighting. |
+| [`roblox-open-world-crime`](skills/roblox-open-world-crime/SKILL.md) | Build an open city cops and robbers game with wanted heat, robbery timers, carried loot, arrests, jail, escape and vehicles, kept suitable for all ages. Use for jailbreak style escapes, heist cities and police roleplay with progression. |
+| [`roblox-pirate-seas`](skills/roblox-pirate-seas/SKILL.md) | Build a pirate or sea adventure game with crewed ships, cannons, hull damage and flooding, repairs, islands, treasure and boss encounters. Use for ship battles, island-hopping adventure fighting and crew voyages. |
+| [`roblox-superhero`](skills/roblox-superhero/SKILL.md) | Build a superhero game with original heroes, a power energy bar, telekinesis grab and throw, flight, rescue calls and a city that reacts. Use for open city hero play, superpower training and rescue games. |
+| [`roblox-sword-fighting`](skills/roblox-sword-fighting/SKILL.md) | Build a sword fighting arena with windups, active swing windows, directional parries, clashes, lunges and server-checked blade reach. Use for samurai duels, knight melees, free-for-all sword maps and tower fights. |
+
+</details>
+
+<details>
+<summary><b>Music, media and social games</b> (11): Rhythm, bands, dance, events, showcases, hangouts, trading and avatar catalogs</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-avatar-catalog`](skills/roblox-avatar-catalog/SKILL.md) | Build an avatar catalog and outfit maker with search, try on, saved outfits, purchase prompts, themes and sharing. Use for catalog editors, outfit inspiration feeds or dress and vote games. |
+| [`roblox-concert-event`](skills/roblox-concert-event/SKILL.md) | Build a live concert, award show or brand event with a show timeline synced for every viewer, crowd energy, replays and safe hosting. Use for virtual tours, festivals or seasonal events. |
+| [`roblox-dance-emotes`](skills/roblox-dance-emotes/SKILL.md) | Build a dance and emote hangout with synced group dancing, an emote menu, song-timed routines and formations. Use for emote testers, dance floors, random play dance or dance battles. |
+| [`roblox-donation-booths`](skills/roblox-donation-booths/SKILL.md) | Build a donation booth game with claimable stands, filtered signs, official Robux transfers or purchases, raised totals and anti-spam rules. Use for booth plazas, tip stages or stand games. |
+| [`roblox-idol-career`](skills/roblox-idol-career/SKILL.md) | Build a fame career game where players audition, train, debut, perform and grow an audience as a singer, actor or video creator. Use for trainee stories, group labels or channel tycoons. |
+| [`roblox-instruments-bands`](skills/roblox-instruments-bands/SKILL.md) | Build playable instruments, band stages and orchestras with seats, live note relay between players, pitch from samples, sheet guides, conducting and audience features. Use for piano halls, band simulators, marching bands and karaoke rooms. |
+| [`roblox-movie-animation-makers`](skills/roblox-movie-animation-makers/SKILL.md) | Build an in-game movie or animation maker with actors, keyframes, a timeline, playback, safe captions and sharing. Use for video editors, meme animation places or director games. |
+| [`roblox-rhythm`](skills/roblox-rhythm/SKILL.md) | Build a rhythm game with note charts timed to the song, timing windows, combo scoring, latency calibration, a synced multiplayer start and server-checked results. Use for falling note lanes, tap tiles, note battles and slicing games. |
+| [`roblox-roleplay-hangout`](skills/roblox-roleplay-hangout/SKILL.md) | Build a hangout or voice chat place with cozy gathering spots, private rooms with owner controls, shared activities and strong safety tools. Use for chill spots, lounges, voice games or social towns. |
+| [`roblox-showcase`](skills/roblox-showcase/SKILL.md) | Build a showcase or atmosphere world that people explore for its beauty, mood or craft, with viewpoints, secrets, photo tools and smooth performance. Use for scenic places, museums or walkthroughs. |
+| [`roblox-trading-hub`](skills/roblox-trading-hub/SKILL.md) | Build a trading hub where players post have and want listings, browse stands, meet and swap safely. Use for trade plazas, collectible swap games, card or toy trading and market places. |
+
+</details>
+
+<details>
+<summary><b>Obby and movement games</b> (11): Classic, tower, troll, teamwork and escape obbies, runners, rides and parkour</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-auto-runner`](skills/roblox-auto-runner/SKILL.md) | Build an auto runner or rhythm dash game with constant forward speed, one-button jumps, beat-synced levels, instant retry and verified finishes. Use for music platformers, lane runners and endless runners. |
+| [`roblox-classic-obby`](skills/roblox-classic-obby/SKILL.md) | Build a long classic or mega obby with hundreds of stages in themed worlds, server-checked progress, stage select, streaming and a fair skip. Use for mega obbies, easy obbies or themed stage courses. |
+| [`roblox-difficulty-chart-obby`](skills/roblox-difficulty-chart-obby/SKILL.md) | Build a difficulty chart obby with color coded tiers, a visible chart, a tuned difficulty curve, tier badges and death data for rebalancing. Use for chart obbies or chart towers. |
+| [`roblox-dont-touch-horror-obby`](skills/roblox-dont-touch-horror-obby/SKILL.md) | Build a do-not-do-that horror obby where one rule, such as no splashing or no noise, wakes a monster. Covers noise meters, fair hazards, co-op rescue and mild scares. Use for stay-quiet, stay-dry or keep-moving games. |
+| [`roblox-escape-obby`](skills/roblox-escape-obby/SKILL.md) | Build an escape-the-villain obby with a chasing character, fair catches, checkpoints, themed stages and co-op moments. Use for prison runs, spooky house escapes or any run-from-someone obstacle course. |
+| [`roblox-parkour`](skills/roblox-parkour/SKILL.md) | Build a parkour movement game with momentum, wall runs, vaults, slides, ledge grabs, timed routes and server checks. Use for city free running, first-person parkour, speedrun courses or parkour tag. |
+| [`roblox-ride-games`](skills/roblox-ride-games/SKILL.md) | Build cart rides, coasters and downhill rides with smooth track movement, speed control, derailing, checkpoints and co-op seats. Use for cart rides, sled or bike descents and silly-vehicle downhill runs. |
+| [`roblox-scale-twist-obby`](skills/roblox-scale-twist-obby/SKILL.md) | Build a one-twist obby where you shrink, grow, speed up, ride something or lose a move, with server-set body stats and stages designed around them. Use for obby-but-you titles and step-by-step speed escapes. |
+| [`roblox-teamwork-obby`](skills/roblox-teamwork-obby/SKILL.md) | Build a co-op or two player obby with pressure plate gates, partner pairing, shared checkpoints, tethers, roles and a plan for leavers. Use for duo obbies, carry puzzles or team escapes. |
+| [`roblox-tower-obby`](skills/roblox-tower-obby/SKILL.md) | Build a randomized tower obby with stacked sections, a shared round timer, no checkpoints, server-checked finishes and safe power-ups. Use for tower climbs, round obbies or daily towers. |
+| [`roblox-troll-tower`](skills/roblox-troll-tower/SKILL.md) | Build a social troll tower where players climb together and can grab, carry and toss each other, with free escapes, immunity, safe zones and anti-abuse rules. Use for carry towers or prank obbies. |
+
+</details>
+
+<details>
+<summary><b>Party and table games</b> (11): Minigames, elimination shows, hide and seek, drawing, quizzes, words, chess and cards</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-board-card-games`](skills/roblox-board-card-games/SKILL.md) | Build chess, checkers, card, tile and bingo games with a server rules engine, private hands, turn order, reconnect handling and bots. Use for any tabletop game, classic or newly invented. |
+| [`roblox-category-quiz`](skills/roblox-category-quiz/SKILL.md) | Build name-it, category, feud and trivia games with forgiving answer matching, rarity scoring, reviewed question banks and filtered player text. Use for name all the animals, flag quizzes or survey show games. |
+| [`roblox-co-op-comedy`](skills/roblox-co-op-comedy/SKILL.md) | Build a co-op comedy game where players are chained, carry each other or share one vehicle, with safe ropes, shared checkpoints, rescue moves and solo fallback. Use for two player obbies and wobbly physics parties. |
+| [`roblox-drawing-coloring`](skills/roblox-drawing-coloring/SKILL.md) | Build drawing, copying, color-by-number and color-matching games with a server-owned canvas, fair accuracy scoring, safe sharing and duels. Use for copy the picture, draw from memory, flag painting or coloring books. |
+| [`roblox-elimination-show`](skills/roblox-elimination-show/SKILL.md) | Build an elimination game show with stop-and-go rounds, memory bridges, votes, spectating and a final winner. Use for survive-the-challenge shows, reality contests and last-player-standing round series. |
+| [`roblox-hide-and-seek`](skills/roblox-hide-and-seek/SKILL.md) | Build hide and seek or prop hunt with server-run disguises, fair seeker tags, hiding maps, taunts and role rotation. Use for classic seek, object morphs, paint-to-blend games or monster hunts. |
+| [`roblox-math-education`](skills/roblox-math-education/SKILL.md) | Build a learning or school game with server-made questions, fair answer checks, adaptive difficulty and feedback that teaches. Use for math races, quiz survival, classroom sims and study games. |
+| [`roblox-minigame-party`](skills/roblox-minigame-party/SKILL.md) | Build a minigame party game with a plug-in minigame contract, fair picking by player count, safe cleanup, spectating and party-friendly rewards. Use for round-based party collections, duel tables and festival stalls. |
+| [`roblox-table-duels`](skills/roblox-table-duels/SKILL.md) | Build seated table duels and pressure minigames with fair turns, hidden information the server protects, turn timers, clean forfeits and rematches. Use for bluffing, risk and take-a-turn games for 2 to 4. |
+| [`roblox-tag-and-chase`](skills/roblox-tag-and-chase/SKILL.md) | Build tag games and playground chases with server-checked tags, lag-fair ranges, no tag-backs, bomb timers, freeze tag and musical chairs. Use for tag, hot potato, dodgeball and infection modes. |
+| [`roblox-word-battle`](skills/roblox-word-battle/SKILL.md) | Build word chain, word bomb and spelling games with a server turn clock, dictionary checks, no repeats, filtered display and fair elimination. Use for last-letter duels, letter bomb tables and spelling races. |
+
+</details>
+
+<details>
+<summary><b>Puzzle, story and adventure games</b> (11): Escape rooms, merging, cleaning, scavenger hunts, chapter stories, jobs and road trips</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-casual-puzzle`](skills/roblox-casual-puzzle/SKILL.md) | Build one-screen puzzles such as block fitting, one stroke paths, unscrewing, line drawing and minesweeper, with server-checked moves, level data, daily boards, hints and stars. Use for phone friendly puzzle games. |
+| [`roblox-choice-adventure`](skills/roblox-choice-adventure/SKILL.md) | Build short goal and choice games with timed errands, two-door decisions, visible consequences and several endings, using a server route graph. Use for catch-your-flight, shopping errands and would-you-rather towers. |
+| [`roblox-cleaning-satisfying`](skills/roblox-cleaning-satisfying/SKILL.md) | Build cleaning, washing, tidying and other satisfying games with a server dirt grid, fair brush checks, completion feedback, tools and upgrades. Use for power washing, pool, room and ASMR style games. |
+| [`roblox-driving-test-comedy`](skills/roblox-driving-test-comedy/SKILL.md) | Build pass-the-test comedy games with a server examiner that tracks speed, stop lines and cones, a reacting instructor, penalty points and retries. Use for driving, boat or bike license games and exam day comedies. |
+| [`roblox-escape-room`](skills/roblox-escape-room/SKILL.md) | Build escape rooms with chained puzzles, clues, keypads and locks, per-party room copies, hints and timers, all checked by the server. Use for themed rooms, endless room series and co-op puzzle escapes. |
+| [`roblox-exploration-expedition`](skills/roblox-exploration-expedition/SKILL.md) | Build expedition and exploration games with stamina, warmth, supplies, camps as checkpoints, weather, landmarks and team rescue. Use for mountain climbing, polar treks, caving, hiking and backpacking games. |
+| [`roblox-job-operator`](skills/roblox-job-operator/SKILL.md) | Build job and operator simulators where players take requests, judge them, act in steps and get scored, from dispatcher and lifeguard to barber, mechanic or courier. Includes a server ticket queue and ranks. |
+| [`roblox-merge-puzzle`](skills/roblox-merge-puzzle/SKILL.md) | Build merge and combine games with a server grid or recipe book, item tiers, spawners, orders, discovery and offline rules. Use for number merging, drop-and-merge, element crafting and merge shops. |
+| [`roblox-road-trip`](skills/roblox-road-trip/SKILL.md) | Build a co-op road trip game with a car that burns fuel and breaks down, scavenging stops, an endless or staged road and distance goals. Use for desert drives, camper vans, RV escapes and train journeys. |
+| [`roblox-scavenger-hunt`](skills/roblox-scavenger-hunt/SKILL.md) | Build find-them-all games with hidden collectibles, server-checked pickup, a saved index, hints, difficulty tiers and new areas. Use for collect-the-items, secret hunting, seasonal egg style hunts and hidden object games. |
+| [`roblox-story-games`](skills/roblox-story-games/SKILL.md) | Build chapter based story games with a server director, party objectives, group choices, cutscene beats, checkpoints and multiple endings. Use for co-op stories, mystery chapters and family adventure episodes. |
+
+</details>
+
+<details>
+<summary><b>RPG and creature games</b> (11): Action, turn-based and dungeon RPGs, taming, civilizations, animals, dragons and horses</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-action-rpg`](skills/roblox-action-rpg/SKILL.md) | Build an action RPG with real-time combat, classes, quests, bosses, loot and levels, where the server decides every hit and reward. Use for open world RPGs, sword adventures and roguelite survivor games. |
+| [`roblox-animal-life`](skills/roblox-animal-life/SKILL.md) | Build an animal life simulator where players live as wolves, cats, birds or insects, follow scents, form packs, find food, raise young and roleplay in the wild. Use for feral survival and pet-eye-view games. |
+| [`roblox-anime-rpg`](skills/roblox-anime-rpg/SKILL.md) | Build an original anime style RPG with combo strings, flashy techniques, a power-up meter, lineages and story arcs, using your own world and characters. Use for cursed-energy, demon-hunter or ninja style adventures. |
+| [`roblox-civilization-survival`](skills/roblox-civilization-survival/SKILL.md) | Build a tribe or village survival game where players found settlements, gather and share stockpiles, take jobs, advance through ages, trade and fight rival towns. Use for civilization, dynasty and tribe games. |
+| [`roblox-dragon-dinosaur`](skills/roblox-dragon-dinosaur/SKILL.md) | Build a dragon or dinosaur game where players hatch, feed and grow a creature through life stages, survive, fly or hunt, collect species and breed. Use for creature survival, dragon riding and dino parks. |
+| [`roblox-dungeon-crawler`](skills/roblox-dungeon-crawler/SKILL.md) | Build a dungeon crawler or raid game with party lobbies, randomized rooms, clear-to-open doors, boss phases, difficulty tiers and personal loot. Use for dungeon runs, roguelite descents and raid bosses. |
+| [`roblox-forge-crafting`](skills/roblox-forge-crafting/SKILL.md) | Build a mine and forge game where players dig ores, choose a recipe mix, hammer in a timing minigame and get weapons or tools with traits. Use for blacksmith RPGs, mining tycoons and forge simulators. |
+| [`roblox-horse-riding`](skills/roblox-horse-riding/SKILL.md) | Build a horse game with gaits, stamina, care and bonding, wild horse taming, breeding with inherited coats, stables, trails and competitions. Use for ranches, equestrian roleplay, show jumping and horse racing. |
+| [`roblox-medieval-kingdom`](skills/roblox-medieval-kingdom/SKILL.md) | Build a medieval or fantasy kingdom roleplay with roles from peasant to monarch, jobs, decrees, guards, courts, castles and fair limits on power. Use for castle roleplay, royal towns and kingdom tycoons. |
+| [`roblox-monster-taming`](skills/roblox-monster-taming/SKILL.md) | Build a creature catching game with wild encounters, catch chances, unique stats, a team and storage, habitats and evolution, using your own creatures. Use for monster collectors, lasso taming and creature ranches. |
+| [`roblox-turn-based-rpg`](skills/roblox-turn-based-rpg/SKILL.md) | Build a turn-based RPG with a server-run battle system, speed order, skills and statuses, timed blocks, parties and roguelike runs. Use for JRPG adventures, deckbuilder dungeons and tactical battles. |
+
+</details>
+
+<details>
+<summary><b>Roleplay and life games</b> (11): Towns, schools, emergency services, pets, fashion, makeup, food and careers</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-camp-school-horror-roleplay`](skills/roblox-camp-school-horror-roleplay/SKILL.md) | Build themed night roleplay at a summer camp, sleepover or night school with day and night phases, safe light, campfire fuel, gentle scares, a visitor character and comfort settings. Use for spooky social games. |
+| [`roblox-dress-up`](skills/roblox-dress-up/SKILL.md) | Build a dress up or fashion show game with themes, a timed wardrobe, a runway, anonymous peer voting, fair scoring, ranks and outfit saving. Use for runway contests, outfit battles or styling games. |
+| [`roblox-emergency-services`](skills/roblox-emergency-services/SKILL.md) | Build police, fire, medical or rescue roleplay with a dispatch queue, call types, unit roles, scene work, civilians and fair enforcement rules. Use for patrol, firefighter, paramedic or lifeguard games. |
+| [`roblox-facility-roleplay`](skills/roblox-facility-roleplay/SKILL.md) | Build facility, containment, prison or asylum roleplay with clearance keycards, lockdowns, teams with different goals, breaches and fair capture rules. Use for secret lab or anomaly containment games. |
+| [`roblox-food-mukbang`](skills/roblox-food-mukbang/SKILL.md) | Build cooking, bakery, restaurant roleplay or eating show games with server-run stations, recipe steps, cook and burn timers, orders, shared kitchens and eating emotes. Use for food and mukbang games. |
+| [`roblox-life-simulator`](skills/roblox-life-simulator/SKILL.md) | Build a life or career simulator with jobs, multi-step shifts, promotions, paychecks, homes, gentle needs and player choices. Use for work-your-way-up, town job or grow-up life games. |
+| [`roblox-makeup-decorating`](skills/roblox-makeup-decorating/SKILL.md) | Build makeup, nail, cake, lunch box or room decorating contests with a layered paint canvas, server-checked strokes, undo, themes, judging and client commissions. Use for creative styling and decorate games. |
+| [`roblox-morph-roleplay`](skills/roblox-morph-roleplay/SKILL.md) | Build a morph or character roleplay game with a server-checked costume catalog, unlocks, hidden morph hunting, factions and ability-light roleplay. Use for creature, robot, animal or original character roleplay. |
+| [`roblox-pet-care`](skills/roblox-pet-care/SKILL.md) | Build a pet care and adoption game with gentle needs, care actions, growth stages, following pets, homes and safe trading. Use for adopt-a-pet, raise-a-creature, baby care or animal rescue games. |
+| [`roblox-school-roleplay`](skills/roblox-school-roleplay/SKILL.md) | Build a school roleplay game with a bell timetable, limited staff roles, classrooms, attendance, clubs and moderation. Use for high school, academy, boarding school or magic school roleplay. |
+| [`roblox-town-roleplay`](skills/roblox-town-roleplay/SKILL.md) | Build a town or family roleplay game with claimable houses, door permissions, jobs, vehicles, outfits, props, filtered name signs and moderation. Use for city life, family, daycare and dollhouse roleplay. |
+
+</details>
+
+<details>
+<summary><b>Shooter and vehicle combat games</b> (10): Arena, sniper, tactical and zombie shooters, battle royale, heists, tanks and ships</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-arena-shooter`](skills/roblox-arena-shooter/SKILL.md) | Build a fast arena or duel first person shooter with safe spawn picking, spawn protection, kill and assist credit, movement, small maps, ranks and fair weapons. Use for free for all, team deathmatch or 1v1 duels. |
+| [`roblox-battle-royale`](skills/roblox-battle-royale/SKILL.md) | Build a battle royale with a lobby, drop, floor loot, a server-run shrinking zone, spectating, squads and placements. Use for last one standing shooters, building royales or small arena royales. |
+| [`roblox-gun-knife-duels`](skills/roblox-gun-knife-duels/SKILL.md) | Build short knife and gun showdown duels with challenge pads, 1v1 to 4v4 rounds, thrown blades, one-shot accuracy, ranks and skins. Use for sheriff style duels, knife arenas, revolver duels or quick draw games. |
+| [`roblox-heist-stealth`](skills/roblox-heist-stealth/SKILL.md) | Build heist and stealth games with guard vision and suspicion, noise, alarms, loot bags, crew roles and a getaway. Use for bank jobs, house burglary comedy, co-op robberies or sneaking games. |
+| [`roblox-hunting`](skills/roblox-hunting/SKILL.md) | Build a hunting game with animals that see, hear and smell, tracks and blood trails, fair shot placement, trophies and gear. Use for deer or hog hunting, falconry, dinosaur tracking or open-world wildlife games. |
+| [`roblox-naval-air-combat`](skills/roblox-naval-air-combat/SKILL.md) | Build warship, plane and combined arms battles with simple flight and sailing, turrets, missile lock and flares, carriers and team objectives. Use for dogfights, sea battles, ship duels or air and sea wars. |
+| [`roblox-sniper`](skills/roblox-sniper/SKILL.md) | Build a sniper game with scoped aiming, server-simulated bullets with travel time and drop, breath control, headshots, counterplay, contracts and duels. Use for sniper arenas, sniper versus runners or find the target games. |
+| [`roblox-tactical-shooter`](skills/roblox-tactical-shooter/SKILL.md) | Build a team tactical shooter with slow deliberate fights, downed and revive states, squads, objectives, loadout classes and mission or large battle modes. Use for police raid, milsim or capture the point games. |
+| [`roblox-tank-combat`](skills/roblox-tank-combat/SKILL.md) | Build a tank game with weighty driving, slow turrets, server shells, armor angles, weak spots, upgrade trees and team battles. Use for realistic tank battles, crew tanks, tank arenas or tank evolution games. |
+| [`roblox-zombie-waves`](skills/roblox-zombie-waves/SKILL.md) | Build a co-op wave shooter with a server wave director, spawn budgets, validated shots, downed teammates and between-wave upgrades. Use for zombie survival, horde arenas or base defense shooting. |
+
+</details>
+
+<details>
+<summary><b>Simulator and collecting games</b> (11): Fishing, gardens, pets, mining, clickers, rarity rolls, stealing and training</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-fishing`](skills/roblox-fishing/SKILL.md) | Build a fishing game with casting, bites, a fair reel fight, rarity tables, zones, rods and selling. Use for cast-and-collect, realistic angling, ice fishing or fishing tycoons. |
+| [`roblox-garden-growing`](skills/roblox-garden-growing/SKILL.md) | Build a garden or farm game with plots, real time crop growth that continues offline, seed shop restocks, mutations, harvest and selling. Use for grow a plant games, idle gardens, crop or animal farms. |
+| [`roblox-idle-clicker`](skills/roblox-idle-clicker/SKILL.md) | Build a clicker or idle game with server counted clicks, generators, growing costs, offline earnings, rebirths and readable big numbers. Use for clicker simulators, idle tycoon style incrementals or click to gain games. |
+| [`roblox-launch-throw`](skills/roblox-launch-throw/SKILL.md) | Build a throw, launch or distance game with a power meter, server-computed arcs, landing zones, prizes and range upgrades. Use for throw-for-pets, cannon launch, long-drive or fling games. |
+| [`roblox-mining-digging`](skills/roblox-mining-digging/SKILL.md) | Build a mining, digging or drilling game with a server owned block grid made on demand, tool power, backpack limits, depth layers, ores and selling. Use for dig to find games, mine tycoons, drill games or hole digging. |
+| [`roblox-pet-collecting`](skills/roblox-pet-collecting/SKILL.md) | Build a pet hatching game with eggs, displayed hatch odds, unique pet copies, equip slots, multipliers, fusing and worlds. Use for hatch and collect simulators, egg hunting games or pet raising collections. |
+| [`roblox-rng-rolling`](skills/roblox-rng-rolling/SKILL.md) | Build a roll for rarity game with server rolls, exact displayed odds, luck boosts, pity, auto roll, a collection index and crafting sinks. Use for aura RNG, roll for army or cars, or any 1 in N chase game. |
+| [`roblox-speed-incremental`](skills/roblox-speed-incremental/SKILL.md) | Build a plus one per step incremental where moving raises speed, jump or size, which opens longer courses, wins and rebirths. Use for speed simulators, keyboard escape courses, plus one evolution or train to get further games. |
+| [`roblox-steal-collect`](skills/roblox-steal-collect/SKILL.md) | Build a steal and defend collection game with plots that earn income, carrying stolen items home, base locks, chasing and protection for new players. Use for steal a pet, egg heist, or collect and raid base games. |
+| [`roblox-strength-training`](skills/roblox-strength-training/SKILL.md) | Build a gym or training game with rep timing, per-muscle growth, weights, gates that test strength and contests. Use for lifting simulators, plus-one-strength games or train-and-fight loops. |
+| [`roblox-swarm-colony`](skills/roblox-swarm-colony/SKILL.md) | Build a swarm, colony or army game where one player commands many units that gather, fight and multiply. Use for bee hives, ant nests, army tycoons, troop rolling or follower armies. |
+
+</details>
+
+<details>
+<summary><b>Tycoon, building and vehicle games</b> (13): Shops, parks, factories, block building, physics, crashes, driving, flight and trains</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-build-and-ride`](skills/roblox-build-and-ride/SKILL.md) | Build a game where players assemble a boat, car or cart from blocks and parts, launch it through hazards, earn by distance and upgrade. Use for boat-for-treasure, build-a-car or draw-a-cart games. |
+| [`roblox-creative-building`](skills/roblox-creative-building/SKILL.md) | Build a home building and decorating game with plots, furniture placement, painting, budgets, saving and visiting. Use for house builders, dream home roleplay, interior design or renovation games. |
+| [`roblox-destruction-crash`](skills/roblox-destruction-crash/SKILL.md) | Build a crash or destruction game with breakable structures, support collapse, vehicle impact damage, debris budgets and resets. Use for car crash sandboxes, demolition games or smash-to-earn loops. |
+| [`roblox-driving-world`](skills/roblox-driving-world/SKILL.md) | Build an open-world driving game with a road network, delivery and passenger jobs, fuel, traffic, car meets and map streaming. Use for cruising, truck, bus, taxi, road trip or driving roleplay games. |
+| [`roblox-factory-automation`](skills/roblox-factory-automation/SKILL.md) | Build a factory or automation game with droppers, conveyors, processors, sellers, bottlenecks and offline production. Use for conveyor tycoons, product factories or planning-style industry games. |
+| [`roblox-flight-simulator`](skills/roblox-flight-simulator/SKILL.md) | Build a flight game with a forgiving flight model, takeoff and landing, routes and passengers, cockpit controls and server-checked rewards. Use for airliner sims, landing challenges or light air games. |
+| [`roblox-motorcycle-offroad`](skills/roblox-motorcycle-offroad/SKILL.md) | Build a dirt bike, moped or 4x4 game with wheelies, flips, trick combos, mud and rock trails, winching and crashes. Use for motocross, bike life, stunt riding, mudding or off-road trail games. |
+| [`roblox-physics-playground`](skills/roblox-physics-playground/SKILL.md) | Build a ragdoll or physics sandbox with grabbing, throwing, spawnable toys, safe network ownership and anti-grief rules. Use for fling games, ragdoll playgrounds, dummy sandboxes or toy physics worlds. |
+| [`roblox-shop-tycoon`](skills/roblox-shop-tycoon/SKILL.md) | Build a restaurant, bakery, cafe, salon or store tycoon with customers, orders, hands-on service, staff and decoration. Use when players run a business by serving visitors and expanding it. |
+| [`roblox-theme-park-tycoon`](skills/roblox-theme-park-tycoon/SKILL.md) | Build a theme park, water park, zoo, aquarium, hotel or airport tycoon where placed attractions draw simulated guests who queue, rate and pay. Use for park builders and hospitality management. |
+| [`roblox-train-bus-truck`](skills/roblox-train-bus-truck/SKILL.md) | Build a train, bus or truck game with routes, stops, timetables, doors, passengers, cargo contracts and scoring for smooth driving. Use for railway sims, bus sims, trucking or delivery hauling. |
+| [`roblox-vehicle-collection-tycoon`](skills/roblox-vehicle-collection-tycoon/SKILL.md) | Build a car dealership, garage or vehicle collecting game with showrooms, buying, restoring, selling and driving owned cars. Use for dealership tycoons, car flipping, auctions or roll-for-cars games. |
+| [`roblox-voxel-sandbox`](skills/roblox-voxel-sandbox/SKILL.md) | Build a block building sandbox with a voxel grid, placing and breaking, chunked saving, plots or worlds and permissions. Use for block builders, pixel islands, build battles or mine-and-build games. |
+
+</details>
+
+<details>
+<summary><b>Racing and sports games</b> (10): Circuit racing, drift, soccer, basketball, volleyball, golf, skating and more</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-american-football-baseball`](skills/roblox-american-football-baseball/SKILL.md) | Build American football, baseball or ice hockey games with timed pitches and swings, passing and catching, downs, innings and positions. Use for bat and ball games, gridiron matches or rink sports. |
+| [`roblox-anime-sports`](skills/roblox-anime-sports/SKILL.md) | Build an ability-based sports game where styles give special shots, dashes, a charged awakening meter and dramatic moments on top of soccer, volleyball, basketball or other ball rules. Use for super-powered sports. |
+| [`roblox-basketball`](skills/roblox-basketball/SKILL.md) | Build a basketball game with a timed shot meter, contests, dunks, steals, rebounds, half court or full court matches and player builds. Use for pickup parks, ranked teams, arcade hoops or career modes. |
+| [`roblox-board-sports`](skills/roblox-board-sports/SKILL.md) | Build a skateboarding, snowboarding, skiing, surfing or skating game with air tricks, spins, grabs, grinds, clean landings, lines and combos. Use for skate parks, ski resorts, wave riding or downhill runs. |
+| [`roblox-circuit-racing`](skills/roblox-circuit-racing/SKILL.md) | Build a circuit or formula racing game with qualifying, sector times, track limits, penalties, pit stops and tire wear. Use for grand prix, touring car, motorcycle road racing or drag events. |
+| [`roblox-drift`](skills/roblox-drift/SKILL.md) | Build a drift or touge game with slide scoring, angle and speed combos, wall clipping rules, tandem runs, tuning and car meets. Use for drifting, mountain pass runs, drift karts or gymkhana. |
+| [`roblox-golf-bowling-pool`](skills/roblox-golf-bowling-pool/SKILL.md) | Build golf, mini golf, bowling, pool, darts or other take-turns aiming games with aim and power input, physics balls, turns, scoring and spin. Use for precision target sports and casual table games. |
+| [`roblox-soccer`](skills/roblox-soccer/SKILL.md) | Build a soccer (association football) game with a server-owned ball, dribbling, charged kicks, passing, tackles, goals, keepers and teams. Use for pitch matches, street football, penalty duels, car soccer or career modes. |
+| [`roblox-tennis-combat-sports`](skills/roblox-tennis-combat-sports/SKILL.md) | Build tennis, table tennis, badminton, wrestling, sumo, arm wrestling and other one against one sports with timing, stamina, rallies, pins and referee calls. Use for duel style or tournament sport games. |
+| [`roblox-volleyball`](skills/roblox-volleyball/SKILL.md) | Build a volleyball game with serves, bumps, sets, spikes, blocks, three-touch rallies and timed hits. Use for court or beach volleyball, 2D volleyball, sepak takraw or slap ball games. |
+
+</details>
+
+<details>
+<summary><b>Strategy games</b> (4): Map conquest, base building, unit tower defense and attacking lanes</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-country-conquest`](skills/roblox-country-conquest/SKILL.md) | Build a map conquest or nation strategy game with provinces, troop growth, attacks, income, buildings, alliances and clear readable maps. Use for territory wars, grand strategy, map painting or nation roleplay. |
+| [`roblox-reverse-attack-defense`](skills/roblox-reverse-attack-defense/SKILL.md) | Build a game where the player attacks, sending units down lanes or besieging a fortress against automated defenses. Use for reverse tower defense, lane battlers, siege and raid games. |
+| [`roblox-rts-base-building`](skills/roblox-rts-base-building/SKILL.md) | Build a strategy game with a base, an economy, squads that follow orders and fair battles. Use for army builders, military or medieval bases, map conquest and real-time commander games. |
+| [`roblox-unit-tower-defense`](skills/roblox-unit-tower-defense/SKILL.md) | Build a unit collecting tower defense with summons, a loadout, placement limits, in-match upgrades and co-op waves. Use for hero, creature or troop collecting tower defense games. |
+
+</details>
+
+<details>
+<summary><b>Survival and horror games</b> (11): Anomalies, killers, social deduction, disasters, backrooms, islands and ape movement</summary>
+
+| Skill | What it does |
+| --- | --- |
+| [`roblox-anomaly`](skills/roblox-anomaly/SKILL.md) | Build a spot the anomaly horror game with loops, night shifts, suspicious visitors, clues and fair judgment. Use for anomaly hunts, inspector jobs, is it human games and looping corridor horror. |
+| [`roblox-ape-vr`](skills/roblox-ape-vr/SKILL.md) | Build arm movement games where players climb and leap by pushing with their hands, in VR and on screens. Use for ape and monkey games, VR tag, climbing horror and hand locomotion chases. |
+| [`roblox-bunker-paranoia`](skills/roblox-bunker-paranoia/SKILL.md) | Build a knock at the door shelter game with visitors, team votes, limited supplies, hidden impostors and delayed consequences. Use for bunker survival, let them in games and house sitting horror. |
+| [`roblox-disaster-survival`](skills/roblox-disaster-survival/SKILL.md) | Build a disaster survival game with warnings, readable hazards, shelter rules, rising floods, maps and short rounds. Use for natural disasters, rising lava, tsunami escape and build to survive games. |
+| [`roblox-killer-vs-survivors`](skills/roblox-killer-vs-survivors/SKILL.md) | Build an asymmetric chase game with one hunter and a team of survivors, objectives, downs, rescues and escapes. Use for killer versus survivor, beast escape and last one standing horror games. |
+| [`roblox-liminal-backrooms`](skills/roblox-liminal-backrooms/SKILL.md) | Build liminal horror with endless rooms, level design that unsettles, seeded generation, rare creatures and co-op escape goals. Use for backrooms, poolrooms, empty malls and other liminal exploration. |
+| [`roblox-monster-chase-horror`](skills/roblox-monster-chase-horror/SKILL.md) | Build room by room monster horror with numbered doors, fair tells, hiding spots, keys, chases and co-op runs. Use for door progression horror, mascot monster escapes and chapter chase games. |
+| [`roblox-night-survival`](skills/roblox-night-survival/SKILL.md) | Build a survive the nights game with a day and night cycle, a camp fire, scavenging, growing night threats and co-op roles. Use for forest camping horror, 99 nights style survival and hideouts. |
+| [`roblox-sea-island-survival`](skills/roblox-sea-island-survival/SKILL.md) | Build island, raft and one block survival with resource gathering, grid expansion, needs, night threats and escape goals. Use for stranded island, raft at sea, sky block and one block games. |
+| [`roblox-social-deduction`](skills/roblox-social-deduction/SKILL.md) | Build a social deduction or murder mystery game with secret roles, clues, meetings, voting and fair reveals. Use for murder mystery, impostor, mafia, traitor and skinwalker games. |
+| [`roblox-train-frontier-survival`](skills/roblox-train-frontier-survival/SKILL.md) | Build survival on a moving base such as a train, truck or RV with fuel, stops, looting, defense and a distance goal. Use for frontier rail survival, last train horror and road escape games. |
 
 </details>
 
@@ -322,11 +564,14 @@ New to Roblox? Ask your assistant to start with `roblox-start-here`.
 </details>
 
 <details>
-<summary><b>Game design</b> (3): Core loops, onboarding, economy and accessibility</summary>
+<summary><b>Game design</b> (6): Choosing a game type, genre benchmarks, finding similar games, core loops and onboarding</summary>
 
 | Skill | What it does |
 | --- | --- |
 | [`roblox-game-design`](skills/roblox-game-design/SKILL.md) | Turn an idea into a focused, buildable Roblox game with a core loop, scope, hook and prototype plan. Use for brainstorming, planning, or when a game is not fun. |
+| [`roblox-game-finder`](skills/roblox-game-finder/SKILL.md) | Search a dated list of thousands of real Roblox games by name, subgenre, players, likes, server size and pass prices. Use to find competitors, similar games or examples to study. |
+| [`roblox-game-types`](skills/roblox-game-types/SKILL.md) | Pick the right skill for any type of Roblox game, from obbies and tycoons to shooters, RPGs, roleplay, sports and horror. Read this first when someone describes a game idea. |
+| [`roblox-genre-benchmarks`](skills/roblox-genre-benchmarks/SKILL.md) | Compare Roblox genres and subgenres with real numbers for players, visits, likes, server size and game pass prices. Use when choosing a genre, setting prices or judging how a game is doing. |
 | [`roblox-onboarding`](skills/roblox-onboarding/SKILL.md) | Design the first five minutes so new players understand, win early and stay. Use when many players leave quickly or when building a tutorial. |
 | [`roblox-vr`](skills/roblox-vr/SKILL.md) | Build or adapt games for VR headsets with comfort, hand interaction and readable UI. Use for VR-first games or adding VR support. |
 

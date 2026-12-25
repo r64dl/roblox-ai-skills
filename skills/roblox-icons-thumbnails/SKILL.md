@@ -40,6 +40,8 @@ Show things that are truly in the game. Misleading images bring people who leave
 - **Through the player's eyes**: hands, a tool or a dashboard in front.
 - **Fixed template**: the same frame and logo spot, with a new subject each update.
 
+Each type of game also has its own thumbnail notes: find the type in `roblox-game-types`, then open `references/games.md` in that skill.
+
 Choose the layout that matches the real core loop, then use your own characters and art. Charts change daily, so check the live [Charts](https://www.roblox.com/charts) too.
 
 ## Making renders

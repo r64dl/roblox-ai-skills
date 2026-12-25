@@ -76,6 +76,10 @@ Single target, splash, slow, support, income, anti-air. Each needs a weakness. T
 
 10 to 20 minutes, 2× speed, auto-skip, difficulty modes, rewards even after defeat, and shared or per-player cash decided up front. Place towers through the server checks in `roblox-placement-system`, and block building on the path.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-unit-tower-defense`, `roblox-reverse-attack-defense`, `roblox-rts-base-building`, `roblox-zombie-waves`.
+
 ## Related skills
 
 `roblox-placement-system`, `roblox-enemy-ai`, `roblox-economy-balance`, `roblox-performance`

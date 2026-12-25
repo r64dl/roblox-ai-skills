@@ -106,6 +106,10 @@ Always have one affordable thing and one exciting visible goal. Multiply both co
 
 Rebirth for a permanent multiplier and new content, offline income with a cap, decorations, visiting other plots, and co-op bases.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-shop-tycoon`, `roblox-theme-park-tycoon`, `roblox-factory-automation`, `roblox-vehicle-collection-tycoon`, `roblox-steal-collect`, `roblox-launch-throw`.
+
 ## Related skills
 
 `roblox-economy-balance`, `roblox-player-data`, `roblox-placement-system`

@@ -60,6 +60,10 @@ Friends make it less scary, so split them: tasks in different places, proximity 
 
 Answer the content questionnaire honestly about fear, blood and violence. It decides which ages can play. Add a flashing-light option, avoid realistic gore and self-harm themes, and never use real tragedies.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-monster-chase-horror`, `roblox-anomaly`, `roblox-liminal-backrooms`, `roblox-bunker-paranoia`, `roblox-killer-vs-survivors`, `roblox-night-survival`, `roblox-story-games`.
+
 ## Related skills
 
 `roblox-lighting`, `roblox-audio`, `roblox-enemy-ai`, `roblox-content-policy`, `roblox-prop-kits`, `roblox-creature-design`

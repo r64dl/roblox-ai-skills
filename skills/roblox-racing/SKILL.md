@@ -70,6 +70,10 @@ Freeze vehicles, send the start time from `workspace:GetServerTimeNow()`, and le
 
 Forgiving drift that charges a boost, slipstream behind others, mild catch-up for those far behind (up to about 8%), items that help rather than stop. Save the best lap as a ghost: position samples 10 times per second in a buffer.
 
+## Go deeper
+
+Forty real games with numbers and links are in `references/games.md`. For one exact style, open: `roblox-circuit-racing`, `roblox-drift`, `roblox-motorcycle-offroad`, `roblox-ride-games`, `roblox-driving-world`.
+
 ## Related skills
 
 `roblox-vehicles`, `roblox-server-authority`, `roblox-round-system`
