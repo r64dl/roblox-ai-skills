@@ -29,6 +29,19 @@ Icon: 512 × 512, often shown at 150 or less. Thumbnail: 1920 × 1080, 16:9, up 
 
 Show things that are truly in the game. Misleading images bring people who leave in a minute, and early leaving lowers recommendations.
 
+## Learn from front page games
+
+`references/front-page-games.md` breaks down 40 games from the Roblox charts (25 December 2026), with links. Read it before you plan a set. The layouts that repeat most:
+
+- **Big against small**: a tiny player beside a huge creature or reward.
+- **Action, then reward**: what you do on the left, what you get on the right.
+- **Before and after**: a split picture, weak to strong.
+- **Unseen danger**: the viewer notices the threat, the character doesn't.
+- **Through the player's eyes**: hands, a tool or a dashboard in front.
+- **Fixed template**: the same frame and logo spot, with a new subject each update.
+
+Choose the layout that matches the real core loop, then use your own characters and art. Charts change daily, so check the live [Charts](https://www.roblox.com/charts) too.
+
 ## Making renders
 
 Pose rigs in Studio, choose a low camera angle and a field of view of 30 to 50, use one main light and one rim light, and take the picture at high graphics quality. Finish with color and an outline in an image editor. Leave out interface elements unless they help.
@@ -39,7 +52,7 @@ Short, says the genre, easy to say aloud and search for. One emoji or event tag 
 
 ## Testing
 
-Change one thing at a time, and compare play-through rate over at least a week, with the same weekdays. Creator Hub can test thumbnails for you. Refresh with each large update, but keep a recognizable main character.
+Change one thing at a time, and compare play-through rate over at least a week, with the same weekdays. On the Home Page tab you can activate two to five thumbnails (under 3 MB each), and Roblox shows each player the one most likely to lead to real play. Keep several active instead of picking one winner. Keep key content off the bottom edge, where the player count can cover it. Refresh with each large update, but keep a recognizable main character.
 
 ## Related skills
 
