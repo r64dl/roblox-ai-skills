@@ -36,13 +36,12 @@ Columns: name, subgenre, playing, visits, likes_percent, server_size, created, u
 
 ## Search
 
-Do not read a whole file into context. Search it.
+Do not read a whole file into context. Search it, from this skill's folder.
 
 ```bash
-cd references
-grep -i "fishing" *.csv | head -20                 # by word in the name
-head -15 strategy.csv                              # busiest in one genre
-grep -h ",Tower Obby," obby-platformer.csv | head  # by subgenre
+grep -i "fishing" references/*.csv | head -20      # by word in the name
+head -15 references/strategy.csv                   # busiest in one genre
+grep ",Tower Obby," references/obby-platformer.csv | head  # by subgenre
 ```
 
 To filter by numbers, use Python, because names can contain commas:
